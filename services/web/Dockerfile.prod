@@ -3,7 +3,9 @@
 ###########
 
 # pull official base image
-FROM continuumio/miniconda3:23.5.2-0
+FROM mambaorg/micromamba:debian12-slim AS builder
+
+ARG MAMBA_DOCKERFILE_ACTIVATE=1
 
 # set work directory
 WORKDIR /usr/src/app
@@ -13,6 +15,8 @@ ENV PYTHONDONTWRITEBYTECODE 1
 ENV PYTHONUNBUFFERED 1
 
 # install python dependencies
+RUN micromamba install -y -n base -c conda-forge python=3.12 pip 
+ 
 COPY ./requirements.txt .
 RUN pip wheel --no-cache-dir --no-deps --wheel-dir /usr/src/app/wheels -r requirements.txt
 
@@ -21,15 +25,18 @@ RUN pip wheel --no-cache-dir --no-deps --wheel-dir /usr/src/app/wheels -r requir
 #########
 
 # pull official base image
-FROM continuumio/miniconda3:23.5.2-0
+FROM mambaorg/micromamba:debian12-slim
 
-RUN conda install -c conda-forge -y gcc
-RUN conda install -c conda-forge graph-tool
+ARG MAMBA_DOCKERFILE_ACTIVATE=1
 
+RUN micromamba install -y -n base -c conda-forge python=3.12 pip graph-tool=2.97 && \
+    micromamba clean --all --yes
+    
 # create directory for the app user
 RUN mkdir -p /home/app
 
 # create the app user
+USER root
 RUN addgroup --system app && adduser --system --group app
 
 # create the appropriate directories

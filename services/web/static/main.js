@@ -56,7 +56,7 @@ function buildSelectWidget() {
       valueField: "id",
       labelField: "name",
       sortField: "id",
-      searchField: ['id', 'name', 'TAIR', 'full_name', 'short_name', 'synonyms', 'GMM'],
+      searchField: ['id', 'name', 'TAIR', 'description', 'short_name', 'synonyms', 'mapman'],
       highlight: false,
       render: {
         //   item: function (item, escape) {
@@ -64,11 +64,13 @@ function buildSelectWidget() {
         // },
         option: function (item, escape) {
           let maxlen = 50;
-          let shortName = item['short_name'].length > 0 ? '<span class="name"> {} </span>'.format(v.truncate(escape(item['short_name']), maxlen - 'short name:'.length)) : "";
+          let shortName = '<span class="name"> {} </span>'.format(v.truncate(escape(item['display_label']), maxlen - 'short name:'.length));
           let tair = item.TAIR.length > 0 ? '<span class="caption"> <strong>TAIR identifier:</strong> {} </span>'.format(item.TAIR) : "";
-          let description = item.full_name.length > 0 ? '<span class="caption"> <strong>description:</strong> {} </span>'.format(v.truncate(escape(item.full_name), maxlen - 'description:'.length)) : "";
+          let description = item.description.length > 0 ? '<span class="caption"> <strong>description:</strong> {} </span>'.format(v.truncate(escape(item.description), maxlen - 'description:'.length)) : "";
           let synonyms = item.synonyms.length > 0 ? '<span class="caption"> <strong>synonyms:</strong> {} </span>'.format(v.truncate(escape(item.synonyms), maxlen - 'synonyms:'.length)) : "";
-          let gmm = item['GMM'].length > 0 ? '<span class="caption"> <strong>GMM:</strong> {} </span>'.format(v.truncate(escape(item['GMM']), maxlen - 'GMM:'.length)) : "";
+          // MapMan: the bin codes only (the bins are "<code>_<full name>", |-joined)
+          let codes = item.mapman.split('|').filter(b => b).map(b => b.split('_')[0]).join(', ');
+          let gmm = codes.length > 0 ? '<span class="caption"> <strong>MapMan:</strong> {} </span>'.format(v.truncate(escape(codes), maxlen - 'MapMan:'.length)) : "";
 
           return '<div>\
             {}\
@@ -128,11 +130,11 @@ $(document)
         // console.log(selected_values);
         selected_values.forEach(function (item, index) {
           let node = node_search_data_dict[item];
-          let title = node['short_name'] != '-' ? node['short_name'] : v.truncate(node.node_ID, 25);
+          let title = v.truncate(node.display_label, 25);
           let tair = node['TAIR'].length > 0 ? '<small><strong>TAIR identifier: </strong>{}</small>'.format(node.TAIR, 25) : "";
           let node_id = '<div hidden class="node_id">{}</div>'.format(node.id);
-          let synonyms = node.synonyms.length > 0 ? '<small><strong>Synonyms: </strong>{}</small>'.format(v.truncate(node.synonyms, maxlen)) : "";
-          let description = node.full_name.length > 0 ? '<small><strong>Description: </strong>{}</small>'.format(node.full_name) : "";
+          let synonyms = node.synonyms.length > 0 ? '<small><strong>Synonyms: </strong>{}</small>'.format(v.truncate(node.synonyms.replaceAll('|', ', '), maxlen)) : "";
+          let description = node.description.length > 0 ? '<small><strong>Description: </strong>{}</small>'.format(node.description) : "";
           let list_item = '<a href="#" class="list-group-item list-group-item-action">\
                 <div class="d-flex w-100 justify-content-between">\
                 <h5 class="mb-1">{}</h5>\
@@ -342,34 +344,52 @@ function drawNetwork(graphdata) {
 }
 
 function postprocess_edge(item) {
-  let maxlen = 100;
-  let header = '<table class="table table-striped table-bordered tooltip_table">\
-                  <tbody>';
-  let footer = '</tbody>\
-                  </table>';
   let data = [
-    ['Type', item.type],
-    ['Rank', item.rank],
-    ['Species', item.species],
-    ['Directed', Boolean(item.isDirected)],
-    ['Effect', item.effect],
-    ['TF regulation', Boolean(item.isTFregulation)],
-    ['Source(s)', item.hyperlink.replaceAll("|", "<br>")]
+    ['Interaction', escapeHtml(item.interaction)],
+    ['Type', escapeHtml(item.type)],
+    ['Effect', escapeHtml(item.effect)],
+    ['Rank', escapeHtml(item.rank)],
+    ['Directed', String(item.isDirected)],
+    ['TF regulation', String(Boolean(item.isTFregulation))],
+    ['Species', escapeHtml(item.species)],
+    ['Source(s)', item.hyperlink.split('|').map(x => '<div class="line">{}</div>'.format(x)).join('')]   // links made by the server
   ];
+  item.title = htmlTitle(renderInfo(data));
+  return item;
+}
 
-  let table = '';
-  data.forEach(function (item, index) {
-    if (item[1] != null) {
-      let row = '<tr>\
-                            <td><strong>{}</strong></td>\
-                            <td class="text-wrap">{}</td>\
-                       </tr>'.format(item[0], item[1]);
-      table += row;
+function escapeHtml(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+// node and edge info: field names on the left, values on the right (as in the PSS Explorer)
+function renderInfo(data) {
+  let html = '<div class="node_tooltip_flex">';
+  data.forEach(function (pair) {
+    if (pair[1] != null && pair[1].length > 0) {
+      html += '<div class="key">{}</div><div class="value">{}</div>'.format(pair[0], pair[1]);
     }
   });
-  table = header + table + footer;
-  item.title = htmlTitle(table);
-  return item;
+  return html + '</div>';
+}
+
+// a |-joined list, one value per line
+function lines(s) {
+  return (s || '').split('|').filter(x => x).map(x => '<div class="line">{}</div>'.format(escapeHtml(x))).join('');
+}
+
+// MapMan bins (GoMapMan 2, MapMan4), "<code>_<full name>" |-joined (the names of the bin and its parents
+// joined with '.'): per bin the code and the bin's own name, its parents below (as in the PSS Explorer)
+function mapmanHtml(bins) {
+  return (bins || '').split('|').filter(b => b).map(function (bin) {
+    const i = bin.indexOf('_');
+    const code = bin.slice(0, i), names = bin.slice(i + 1).split('.');
+    const name = names.pop();
+    return '<div class="mapman-bin" title="{}">'.format(escapeHtml(bin)) +
+           '<div><span class="mapman-code">{}</span> {}</div>'.format(escapeHtml(code), escapeHtml(name)) +
+           (names.length ? '<div class="mapman-path"> ({})</div>'.format(names.map(escapeHtml).join(' › ')) : '') +
+           '<span class="visually-hidden">; </span></div>';
+  }).join('');
 }
 
 function postprocess_edges(edges) {
@@ -379,36 +399,23 @@ function postprocess_edges(edges) {
 }
 
 function postprocess_node(node) {
-  let maxlen = 100;
-  let header = '<table class="table table-striped table-bordered tooltip_table">\
-                  <tbody>';
-  let footer = '</tbody>\
-                  </table>';
-
   let data = [
-    ['Short name', node.short_name],
-    ['TAIR', node.TAIR.length > 0 ? '<a target="_blank" href="https://www.arabidopsis.org/servlets/TairObject?name={}&type=locus">{}</a>'.format(node.TAIR, node.TAIR) : ''],
-    ['Type', node.node_type],
-    ['Description', node.full_name],
-    ['Synonyms', node.synonyms],
-    ['GMM annotation', node.GMM],
-    ['Tissue (TAIR Plant Ontology)', node.tissue],
-    ['Note', node.note],
-    ['KnetMiner', node.TAIR.length > 0 ? '<p><a target="_blank" href="https://app.knetminer.com/plants-lite/Arabidopsis_thaliana?{}">Search for {} in KnetMiner</a></p>'.format(jQuery.param({ list: node.TAIR }), node.TAIR) : '']
+    ['Name', escapeHtml(node.display_label)],
+    ['Short name', node.short_name != node.display_label ? escapeHtml(node.short_name) : ''],
+    ['TAIR', node.TAIR.length > 0 ? '<a target="_blank" href="https://www.arabidopsis.org/servlets/TairObject?name={}&type=locus">{}</a>'.format(encodeURIComponent(node.TAIR), escapeHtml(node.TAIR)) : ''],
+    ['Type', escapeHtml(node.node_type) + (node.locus_type ? ' ({})'.format(escapeHtml(node.locus_type)) : '')],
+    ['Description', escapeHtml(node.description)],
+    ['Synonyms', lines(node.synonyms)],
+    ['MapMan', mapmanHtml(node.mapman)],
+    ['Tissue (TAIR Plant Ontology)', escapeHtml((node.tissue || '').replaceAll('|', ', '))],
+    ['Note', escapeHtml(node.note)],
+    // as in the PSS Explorer: a button per external site
+    ['External links', node.TAIR.length > 0 ? '<div class="d-grid gap-2 d-md-block">' +
+        '<a target="_blank" class="btn btn-success btn-sm btn-text" href="https://app.knetminer.com/plants-lite/Arabidopsis_thaliana?{}">Knetminer (ath)</a> '.format(jQuery.param({ list: node.TAIR })) +
+        '<a target="_blank" class="btn btn-success btn-sm btn-text" href="https://gomapman2.nib.si/gene-details/{}">GoMapMan</a>'.format(encodeURIComponent(node.TAIR)) +
+        '</div>' : '']
   ];
-
-  let table = '';
-  data.forEach(function (pair, index) {
-    if (pair[1] != null && pair[1].length > 0) {
-      let row = '<tr>\
-                            <td><strong>{}</strong></td>\
-                            <td class="text-wrap">{}</td>\
-                       </tr>'.format(pair[0], pair[1].replaceAll("|", "<br>"));
-      table += row;
-    }
-  });
-  table = header + table + footer;
-  node.title = htmlTitle(table);
+  node.title = htmlTitle(renderInfo(data));
   return node;
 }
 
@@ -719,12 +726,12 @@ function export_nodes() {
   }
 
   var data = [
-    ['id', 'TAIR', 'type', 'short name', 'description', 'synonyms', 'GMM', 'note', 'Tissue (PO)']
+    ['id', 'TAIR', 'type', 'locus type', 'display label', 'short name', 'description', 'synonyms', 'mapman', 'note', 'Tissue (PO)']
   ];
   netviz.nodes.forEach(function (node, id) {
     var line = new Array;
 
-    ['id', 'TAIR', 'node_type', 'short_name', 'full_name', 'synonyms', 'GMM', 'note', 'tissue'].forEach(function (aname) {
+    ['name', 'TAIR', 'node_type', 'locus_type', 'display_label', 'short_name', 'description', 'synonyms', 'mapman', 'note', 'tissue'].forEach(function (aname) {
       let atr = node[aname];
       if (atr != undefined)
         line.push(format_cell(atr));
@@ -751,12 +758,12 @@ function export_edges() {
   }
 
   var data = [
-    ['from', 'to', 'isDirected', 'rank', 'type', 'effect', 'species', 'isTFregulation', 'interactionSources']
+    ['from', 'to', 'interaction', 'directed', 'rank', 'type', 'effect', 'species', 'isTFregulation', 'interactionSources']
   ];
   netviz.edges.forEach(function (edge, id) {
     var line = new Array;
 
-    ['from', 'to', 'isDirected', 'rank', 'type', 'effect', 'species', 'isTFregulation', 'interactionSources'].forEach(function (aname) {
+    ['from', 'to', 'interaction', 'directed', 'rank', 'type', 'effect', 'species', 'isTFregulation', 'interactionSources'].forEach(function (aname) {
       let atr = edge[aname];
       if (atr != undefined)
         line.push(format_cell(atr));

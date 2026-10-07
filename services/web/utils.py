@@ -1,4 +1,5 @@
 import csv
+import html
 import os
 import pickle
 # import subprocess
@@ -68,18 +69,21 @@ class CKN(object):
 
     def load_CKN(self,  edge_path, node_path):
 
+        # columns: source, interaction, target, directed, rank, effect, type, species, isTFregulation,
+        # interactionSources (CKN v2.0.1: extended SIF, source and target are columns 0 and 2)
         ckn = gt.load_graph_from_csv(
             edge_path,
             directed=False,
+            ecols=(0, 2),
             eprop_types=[
-                "string",
-                "string",
-                "string",
-                "string",
-                "int",
-                "int",
-                "string",
-                "string"
+                "string",   # interaction
+                "string",   # directed: True / False
+                "string",   # rank
+                "string",   # effect
+                "string",   # type
+                "string",   # species
+                "int",      # isTFregulation
+                "string",   # interactionSources: |-joined
             ],
             skip_first=True,
             strip_whitespace=True,
@@ -101,13 +105,13 @@ class CKN(object):
 
             for line in node_file:
                 d = {k:v for k, v in zip(header, line.strip().split("\t"))}
-                node = gt_util.find_vertex(ckn, ckn.vp["name"], d["node_ID"])
+                node = gt_util.find_vertex(ckn, ckn.vp["name"], d["id"])
                 if len(node) == 1:
                     node = node[0]
                     for key in header[:-1]:
                         ckn.vp[key][node] = d[key]
                     key = "tissue"
-                    ckn.vp[key][node] = d[key].split(",")
+                    ckn.vp[key][node] = [t for t in d[key].split("|") if t]
 
         print(ckn.list_properties())
 
@@ -118,7 +122,7 @@ class CKN(object):
         for node in self.graph.vertices():
 
             elt = {'id':int(node)}
-            for atr in ['name', 'short_name', 'TAIR', 'full_name', 'GMM']:
+            for atr in ['name', 'display_label', 'short_name', 'TAIR', 'description', 'mapman']:
                 elt[atr] = self.graph.vp[atr][node]
 
             synonyms = self.graph.vp['synonyms'][node]
@@ -272,6 +276,21 @@ RANK_WIDTH = {
     '4': 0.6,
 }
 
+def source_links(sources):
+    ''' The interaction sources ('|'-joined: DOIs, skm:rx... PSS reactions) as HTML links, '|'-joined '''
+    links = []
+    for source in filter(None, sources.split('|')):
+        if source.startswith('skm:'):
+            url = f"https://skm.nib.si/search?entity_type=reaction&key=reaction_id&query={source[4:]}"
+        elif source.startswith('10.'):
+            url = f"https://doi.org/{source}"
+        else:
+            links.append(html.escape(source))
+            continue
+        links.append(f'<a target="_blank" href="{html.escape(url)}">{html.escape(source)}</a>')
+    return '|'.join(links)
+
+
 def edge_style(attrs):
     e = EDGE_TYPE_STYLE[attrs['type']].copy()
     e['arrows'] = EDGE_EFFECT_STYLE[attrs['effect']]['arrows'].copy()
@@ -281,64 +300,39 @@ def edge_style(attrs):
 
     return e
 
+# by node_type, the PSS class (CKN v2.0.1; the colours of the CKN v2 types)
+GENE_STYLE = {'shape': 'box', 'color': {'background': '#98FB98', 'border': '#057c05'}}
+BIOTIC_STYLE = {
+    'shape': 'diamond',
+    'color': {'background': '#f4a460', 'border': '#ef7a17'},
+    'font': {'vadjust': -40} # label inside node
+}
 NODE_STYLE = {
-    'complex': {
+    'Complex': {
         'shape': 'box',
         'color': {'background': '#9cd6e4', 'border': '#40b0cb'}
     },
     # plant genes -- shades of green,
-    'protein_coding': {
+    'PlantCoding': {
         'shape': 'box',
         'color': {'background': '#66CDAA', 'border': '#48c39a'}
     },
-    'mirna': {
-        'shape': 'box',
-        'color': {'background': '#98FB98', 'border': '#057c05'}
-    },
-    'transposable_element_gene': {
-        'shape': 'box',
-        'color': {'background': '#98FB98', 'border': '#057c05'}
-    },
-    'pseudogene': {
-        'shape': 'box',
-        'color': {'background': '#98FB98', 'border': '#057c05'}
-    },
-    'antisense_long_noncoding_rna': {
-        'shape': 'box',
-        'color': {'background': '#98FB98', 'border': '#057c05'}
-    },
-    'pre_trna': {
-        'shape': 'box',
-        'color': {'background': '#98FB98', 'border': '#057c05'}
-    },
-    'other_rna': {
-        'shape': 'box',
-        'color': {'background': '#98FB98', 'border': '#057c05'}
-    },
-    'small_nucleolar_rna': {
-        'shape': 'box',
-        'color': {'background': '#98FB98', 'border': '#057c05'}
-    },
-    'small_nuclear_rna': {
-        'shape': 'box',
-        'color': {'background': '#98FB98', 'border': '#057c05'}
-    },
-    'biotic': {
-        'shape': 'diamond',
-        'color': {'background': '#cd853f', 'border': '#965e27'},
-        'font': {'vadjust': -40} # label inside node
-    },
-    'abiotic': {
+    'PlantNonCoding': GENE_STYLE,
+    'PlantPseudogene': GENE_STYLE,
+    'ForeignCoding': BIOTIC_STYLE,
+    'ForeignEntity': BIOTIC_STYLE,
+    'ForeignNonCoding': BIOTIC_STYLE,
+    'ForeignAbiotic': {
         'shape': 'diamond',
         'color': {'background': '#cd3f40', 'border': '#a62b2c'},
         'font': {'vadjust': -40} # label inside node
     },
     # every one else,
-    'metabolite': {
+    'Metabolite': {
         'shape': 'circle',
         'color': {'background': '#fff0f5', 'border': '#ff6799'}
     },
-    'process': {
+    'Process': {
         'shape': 'box',
         'color': {'background': '#c4bcff', 'border': '#6e5aff'}
     },
@@ -402,13 +396,14 @@ def graph2json(graph, query_nodes=None, node_limit=None, edge_limit=None):
         nodeData = {}
         group = node_type = graph.vp['node_type'][node]
 
-        for atr in ['short_name', 'TAIR', 'node_type', 'full_name', 'synonyms', 'GMM', 'note']:
+        for atr in ['display_label', 'short_name', 'TAIR', 'node_type', 'locus_type', 'description', 'synonyms', 'mapman', 'note']:
             nodeData[atr] = graph.vp[atr][node]
 
         nodeData['id'] = int(node)
+        nodeData['name'] = graph.vp['name'][node]
         nodeData['group'] = node_type
-        nodeData['label'] = nodeData['short_name']
-        nodeData['tissue'] = ','.join(graph.vp['tissue'][node])
+        nodeData['label'] = nodeData['display_label']
+        nodeData['tissue'] = '|'.join(graph.vp['tissue'][node])
 
         if node in query_nodes:
             nodeData['color'] = {'background': groups_json[group]['color']['background'],
@@ -423,8 +418,10 @@ def graph2json(graph, query_nodes=None, node_limit=None, edge_limit=None):
     for edge  in graph.edges():
         edgeData = {}
 
-        for atr in ['type', 'rank', 'species', 'effect', 'isDirected', 'isTFregulation', 'interactionSources', 'hyperlink']:
+        for atr in ['interaction', 'type', 'rank', 'species', 'effect', 'directed', 'isTFregulation', 'interactionSources']:
             edgeData[atr] = graph.ep[atr][edge]
+        edgeData['isDirected'] = edgeData['directed'] == 'True'
+        edgeData['hyperlink'] = source_links(edgeData['interactionSources'])
 
         edgeData = {**edgeData, **edge_style(edgeData)}
         edgeData['from'] = int(edge.source())

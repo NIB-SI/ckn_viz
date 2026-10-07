@@ -19,8 +19,9 @@ from flask_session import Session
 sess = Session()
 
 BASEDIR = os.path.dirname(__file__)
-CKN_PATH = os.path.join(BASEDIR, 'data/AtCKN-v2-2023.06-biomine.tsv')
-ANNOTATIONS_PATH = os.path.join(BASEDIR, 'data/AtCKN-v2-2023.06_node-annot.tsv')
+# CKN v2.0.1 (CKN v2 in the format of the PSS downloads, MapMan from GoMapMan 2), from skm.nib.si/downloads/ckn
+CKN_PATH = os.path.join(BASEDIR, 'data/AtCKN-v2.0.1-2026.10.tsv')
+ANNOTATIONS_PATH = os.path.join(BASEDIR, 'data/AtCKN-v2.0.1-2026.10_node-annot.tsv')
 
 NODE_DRAW_LIMIT = 25
 EDGE_DRAW_LIMIT = 1000

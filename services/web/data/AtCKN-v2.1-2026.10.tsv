@@ -1458,10 +1458,10 @@ AT1G01250	unknown-influence	AT5G61590	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G01260	unknown-influence	AT1G01720	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G01260	unknown-influence	AT1G01780	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G01260	unknown-influence	AT1G12890	False	3	unk	binding	ath	0	10.1093/nar/gku1053
-AT1G01260	negative-influence	AT1G19180	False	0	inh	post-translational modification	ath	0	10.1093/nar/gkac1000|10.1093/nar/gku1053|10.1126/science.1203877|skm:rx00872|skm:rx00873|skm:rx00874
+AT1G01260	negative-influence	AT1G19180	True	0	inh	post-translational modification	ath	0	10.1093/nar/gkac1000|10.1093/nar/gku1053|10.1126/science.1203877|skm:rx00872|skm:rx00873|skm:rx00874
 AT1G01260	unknown-influence	AT1G25550	False	3	unk	binding	ath	0	10.1093/nar/gku1053
-AT1G01260	negative-influence	AT1G30135	False	0	inh	post-translational modification	ath	0	10.1093/nar/gkac1000|10.1093/nar/gku1053|10.1126/science.1203877|skm:rx00872|skm:rx00873|skm:rx00874
-AT1G01260	negative-influence	AT1G48500	False	0	inh	post-translational modification	ath	0	10.1093/nar/gkac1000|10.1093/nar/gku1053|skm:rx00872|skm:rx00873|skm:rx00874
+AT1G01260	negative-influence	AT1G30135	True	0	inh	post-translational modification	ath	0	10.1093/nar/gkac1000|10.1093/nar/gku1053|10.1126/science.1203877|skm:rx00872|skm:rx00873|skm:rx00874
+AT1G01260	negative-influence	AT1G48500	True	0	inh	post-translational modification	ath	0	10.1093/nar/gkac1000|10.1093/nar/gku1053|skm:rx00872|skm:rx00873|skm:rx00874
 AT1G01260	unknown-influence	AT1G51600	False	2	unk	binding	ath	0	10.1093/nar/gkac1000|10.1093/nar/gku1053|10.1126/science.1203877
 AT1G01260	unknown-influence	AT1G67310	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G01260	unknown-influence	AT1G68670	False	3	unk	binding	ath	0	10.1093/nar/gku1053
@@ -1479,7 +1479,7 @@ AT1G01260	unknown-influence	AT3G21175	False	3	unk	binding	ath	0	10.1093/nar/gku1
 AT1G01260	negative-influence	AT3G23240	True	0	inh	transcription factor regulation	ath	1	skm:rx00206
 AT1G01260	unknown-influence	AT3G24050	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G01260	unknown-influence	AT3G27810	False	3	unk	binding	ath	0	10.1093/nar/gku1053
-AT1G01260	negative-influence	AT3G43440	False	0	inh	post-translational modification	ath	0	10.1093/nar/gkac1000|10.1093/nar/gku1053|skm:rx00872|skm:rx00873|skm:rx00874
+AT1G01260	negative-influence	AT3G43440	True	0	inh	post-translational modification	ath	0	10.1093/nar/gkac1000|10.1093/nar/gku1053|skm:rx00872|skm:rx00873|skm:rx00874
 AT1G01260	unknown-influence	AT3G57800	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G01260	unknown-influence	AT3G61830	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G01260	unknown-influence	AT3G62020	True	2	unk	transcription factor regulation	ath	1	10.1104/pp.105.072280
@@ -1497,13 +1497,13 @@ AT1G01260	unknown-influence	AT4G24470	False	3	unk	binding	ath	0	10.1093/nar/gku1
 AT1G01260	unknown-influence	AT4G29930	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G01260	unknown-influence	AT5G06770	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G01260	unknown-influence	AT5G08130	False	3	unk	binding	ath	0	10.1093/nar/gku1053
-AT1G01260	negative-influence	AT5G13220	False	0	inh	post-translational modification	ath	0	10.1093/nar/gkac1000|10.1093/nar/gku1053|10.1126/science.1203877|skm:rx00872|skm:rx00873|skm:rx00874
-AT1G01260	negative-influence	AT5G20900	False	0	inh	post-translational modification	ath	0	10.1093/nar/gkac1000|10.1093/nar/gku1053|skm:rx00872|skm:rx00873|skm:rx00874
+AT1G01260	negative-influence	AT5G13220	True	0	inh	post-translational modification	ath	0	10.1093/nar/gkac1000|10.1093/nar/gku1053|10.1126/science.1203877|skm:rx00872|skm:rx00873|skm:rx00874
+AT1G01260	negative-influence	AT5G20900	True	0	inh	post-translational modification	ath	0	10.1093/nar/gkac1000|10.1093/nar/gku1053|skm:rx00872|skm:rx00873|skm:rx00874
 AT1G01260	unknown-influence	AT5G24930	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G01260	unknown-influence	AT5G25390	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G01260	unknown-influence	AT5G28300	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G01260	unknown-influence	AT5G39760	False	3	unk	binding	ath	0	10.1093/nar/gku1053
-AT1G01260	negative-influence	AT5G46760	False	0	inh	post-translational modification	ath	0	10.1093/nar/gku1053|skm:rx00879
+AT5G46760	negative-influence	AT1G01260	True	0	inh	post-translational modification	ath	0	10.1093/nar/gku1053|skm:rx00879
 AT1G01260	unknown-influence	AT5G46830	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G01260	unknown-influence	AT5G56860	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G01260	unknown-influence	AT5G57150	False	3	unk	binding	ath	0	10.1093/nar/gku1053|10.3389/fpls.2019.00870
@@ -9514,7 +9514,7 @@ AT1G03445	unknown-influence	AT4G34000	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G03445	unknown-influence	AT4G34160	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G03445	unknown-influence	AT4G35050	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G03445	unknown-influence	AT4G35230	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G03445	positive-influence	AT4G39400	False	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00744
+AT4G39400	positive-influence	AT1G03445	True	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00744
 AT1G03445	unknown-influence	AT4G39890	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G03445	unknown-influence	AT5G08080	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G03445	unknown-influence	AT5G08130	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -28601,7 +28601,7 @@ AT1G08720	unknown-influence	AT1G22300	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G08720	unknown-influence	AT1G31730	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G08720	unknown-influence	AT1G32230	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G08720	unknown-influence	AT1G32530	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G08720	negative-influence	AT1G32640	False	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx01004
+AT1G08720	negative-influence	AT1G32640	True	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx01004
 AT1G08720	unknown-influence	AT1G34210	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G08720	unknown-influence	AT1G34300	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G08720	unknown-influence	AT1G34760	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -33201,7 +33201,7 @@ AT1G09530	positive-influence	AT1G01060	True	1	act	transcription factor regulatio
 AT1G09530	positive-influence	AT1G02340	True	2	act	transcription factor regulation	ath	1	10.1104/pp.105.072280
 AT1G09530	positive-influence	AT1G02400	True	2	act	transcription factor regulation	ath	1	10.1104/pp.105.072280
 AT1G09530	unknown-influence	AT1G09530	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
-AT1G09530	negative-influence	AT1G09570	False	0	inh	post-translational modification	ath	0	10.1093/nar/gku1053|10.1186/1471-2105-10-454|10.3389/fpls.2019.00870|10.1126/science.1203877|skm:rx00839
+AT1G09530	unknown-influence	AT1G09570	False	1	unk	binding	ath	0	10.1093/nar/gku1053|10.1186/1471-2105-10-454|10.3389/fpls.2019.00870|10.1126/science.1203877
 AT1G09530	unknown-influence	AT1G10370	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G09530	unknown-influence	AT1G10470	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G09530	unknown-influence	AT1G10760	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -33250,7 +33250,7 @@ AT1G09530	unknown-influence	AT2G01570	False	1	unk	binding	ath	0	10.1093/nar/gku1
 AT1G09530	unknown-influence	AT2G01760	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G09530	unknown-influence	AT2G02950	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G09530	unknown-influence	AT2G18170	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G09530	positive-influence	AT2G18790	True	0	act	transcription factor regulation	ath	1	10.1186/1471-2105-10-454|10.1126/science.1203877|10.3389/fpls.2019.00870|10.1093/molbev/msv058|10.1093/nar/gku1053|10.1093/nar/gkac1000|skm:rx00917
+AT1G09530	positive-influence	AT2G18790	True	1	act	transcription factor regulation	ath	1	10.1186/1471-2105-10-454|10.1126/science.1203877|10.3389/fpls.2019.00870|10.1093/molbev/msv058|10.1093/nar/gku1053|10.1093/nar/gkac1000
 AT1G09530	unknown-influence	AT2G18915	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G09530	unknown-influence	AT2G20180	False	1	unk	binding	ath	0	10.1093/nar/gku1053|10.3389/fpls.2019.00870|10.1093/nar/gkac1000
 AT1G09530	unknown-influence	AT2G20580	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -33547,7 +33547,7 @@ AT1G09560	unknown-influence	AT5G39150	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G09560	unknown-influence	AT5G39160	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G09560	unknown-influence	AT5G39190	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G09560	unknown-influence	AT5G43980	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G09570	unknown-influence	AT1G09530	True	1	phosphorylation	post-translational modification	ath	0	10.1093/nar/gkac1000
+AT1G09570	negative-influence	AT1G09530	True	0	inh	post-translational modification	ath	0	10.1093/nar/gkac1000|skm:rx00839
 AT1G09570	unknown-influence	AT1G09570	False	1	unk	binding	ath	0	10.1186/1471-2105-10-454|10.1126/science.1203877
 AT1G09570	unknown-influence	AT1G09700	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G09570	unknown-influence	AT1G10470	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -37646,7 +37646,7 @@ AT1G10460	unknown-influence	AT4G14630	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G10460	unknown-influence	AT4G36700	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G10460	unknown-influence	AT5G39120	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G10460	unknown-influence	AT5G39180	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G10470	positive-influence	AT1G10940	False	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00570
+AT1G10940	positive-influence	AT1G10470	True	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00570
 AT1G10470	unknown-influence	AT1G12980	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G10470	unknown-influence	AT1G13980	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G10470	unknown-influence	AT1G17745	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -39015,10 +39015,9 @@ AT1G10940	unknown-influence	AT1G30810	False	3	unk	binding	ath	0	10.1186/1471-210
 AT1G10940	unknown-influence	AT1G30950	False	1	unk	binding	ath	0	10.1093/nar/gku1053|10.1186/1471-2105-10-454|10.3389/fpls.2019.00870|10.1093/nar/gkac1000|10.1126/science.1203877
 AT1G10940	unknown-influence	AT1G31190	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT1G10940	unknown-influence	AT1G44110	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G10940	unknown-influence	AT1G45249	True	0	act/inh	transcription factor regulation	ath	1	skm:rx00610|skm:rx00569
 AT1G10940	unknown-influence	AT1G47220	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G10940	unknown-influence	AT1G47230	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G10940	unknown-influence	AT1G49720	True	0	act/inh	transcription factor regulation	ath	1	skm:rx00610|10.3389/fpls.2019.00870|skm:rx00569
+AT1G10940	unknown-influence	AT1G49720	True	0	act/inh	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00610
 AT1G10940	unknown-influence	AT1G51790	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G10940	unknown-influence	AT1G51820	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G10940	unknown-influence	AT1G57870	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -39075,7 +39074,6 @@ AT1G10940	unknown-influence	AT3G12200	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G10940	unknown-influence	AT3G12360	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G10940	unknown-influence	AT3G13080	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT1G10940	unknown-influence	AT3G14080	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G10940	unknown-influence	AT3G19290	True	0	act/inh	transcription factor regulation	ath	1	skm:rx00610|skm:rx00569
 AT1G10940	unknown-influence	AT3G19590	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G10940	unknown-influence	AT3G19720	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G10940	unknown-influence	AT3G23000	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -39125,7 +39123,6 @@ AT1G10940	unknown-influence	AT4G28540	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G10940	unknown-influence	AT4G29810	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G10940	unknown-influence	AT4G30200	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G10940	unknown-influence	AT4G31920	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G10940	unknown-influence	AT4G34000	True	0	act/inh	transcription factor regulation	ath	1	skm:rx00610|skm:rx00569
 AT1G10940	unknown-influence	AT4G34390	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G10940	unknown-influence	AT4G36930	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G10940	unknown-influence	AT4G38130	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -50580,7 +50577,7 @@ AT1G14920	unknown-influence	AT1G32240	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G14920	unknown-influence	AT1G32310	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G14920	negative-influence	AT1G32640	True	0	inh	binding	ath	0	10.3389/fpls.2019.00870|10.1093/nar/gkac1000|skm:rx00162|10.1073/pnas.1603229113
 AT1G14920	unknown-influence	AT1G35670	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G14920	negative-influence	AT1G45249	False	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|10.1093/nar/gkac1000|skm:rx00608
+AT1G14920	negative-influence	AT1G45249	True	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|10.1093/nar/gkac1000|skm:rx00608
 AT1G14920	unknown-influence	AT1G48270	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G14920	unknown-influence	AT1G48410	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G14920	negative-influence	AT1G48500	True	0	inh	binding	ath	0	10.3389/fpls.2019.00870|skm:rx00159
@@ -50677,7 +50674,7 @@ AT1G14920	unknown-influence	AT3G16857	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G14920	negative-influence	AT3G17860	True	0	inh	binding	ath	0	10.3389/fpls.2019.00870|10.1093/nar/gkac1000|skm:rx00159
 AT1G14920	unknown-influence	AT3G18140	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G14920	unknown-influence	AT3G18780	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G14920	negative-influence	AT3G19290	False	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00608
+AT1G14920	negative-influence	AT3G19290	True	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00608
 AT1G14920	unknown-influence	AT3G21175	False	2	unk	binding	ath	0	10.1073/pnas.1603229113|10.1093/nar/gkac1000
 AT1G14920	unknown-influence	AT3G21180	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G14920	unknown-influence	AT3G21510	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -89434,7 +89431,7 @@ AT1G28370	unknown-influence	AT4G36260	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G28370	unknown-influence	AT4G36500	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
 AT1G28370	unknown-influence	AT5G04340	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
 AT1G28370	unknown-influence	AT5G05190	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
-AT1G28370	positive-influence	AT5G11260	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00715
+AT1G28370	unknown-influence	AT5G11260	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G28370	unknown-influence	AT5G15630	True	2	unk	transcription factor regulation	ath	1	10.1104/pp.105.072280
 AT1G28370	unknown-influence	AT5G17350	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
 AT1G28370	unknown-influence	AT5G20900	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -99986,7 +99983,7 @@ AT1G32640	unknown-influence	AT2G44490	False	2	unk	binding	ath	0	10.1073/pnas.160
 AT1G32640	unknown-influence	AT2G44650	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G32640	unknown-influence	AT2G45600	False	2	unk	binding	ath	0	10.1073/pnas.1603229113
 AT1G32640	positive-influence	AT2G46340	True	1	act	transcription factor regulation	ath	1	10.1093/molbev/msv058
-AT1G32640	negative-influence	AT2G46510	False	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00877
+AT1G32640	negative-influence	AT2G46510	True	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00877
 AT1G32640	unknown-influence	AT2G46600	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G32640	unknown-influence	AT2G46680	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G32640	unknown-influence	AT2G47070	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -105765,7 +105762,7 @@ AT1G35670	unknown-influence	AT5G23320	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G35670	unknown-influence	AT5G23580	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT1G35670	unknown-influence	AT5G23860	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G35670	unknown-influence	AT5G25350	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G35670	positive-influence	AT5G26920	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00805
+AT1G35670	unknown-influence	AT5G26920	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G35670	unknown-influence	AT5G27150	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G35670	unknown-influence	AT5G27320	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G35670	unknown-influence	AT5G27700	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
@@ -105778,7 +105775,7 @@ AT1G35670	unknown-influence	AT5G35790	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G35670	unknown-influence	AT5G37780	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870|10.1186/1471-2164-10-288
 AT1G35670	unknown-influence	AT5G38480	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870|10.1186/1471-2164-10-288
 AT1G35670	unknown-influence	AT5G38560	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G35670	positive-influence	AT5G39610	False	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00733
+AT1G35670	positive-influence	AT5G39610	True	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00733
 AT1G35670	unknown-influence	AT5G41315	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G35670	unknown-influence	AT5G41670	False	1	unk	binding	ath	0	10.1093/nar/gku1053|10.1186/1471-2105-10-454|10.1093/nar/gkac1000|10.1126/science.1203877
 AT1G35670	unknown-influence	AT5G41790	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -105825,7 +105822,7 @@ AT1G35670	unknown-influence	AT5G64070	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G35670	unknown-influence	AT5G65430	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870|10.1186/1471-2164-10-288
 AT1G35670	unknown-influence	AT5G66210	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT1G35670	unknown-influence	AT5G66850	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G35670	positive-influence	AT5G66880	False	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00922|skm:rx00951|skm:rx00956
+AT1G35670	positive-influence	AT5G66880	True	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00922|skm:rx00951|skm:rx00956
 AT1G35680	unknown-influence	AT1G51110	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G35680	unknown-influence	AT1G64500	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G35680	unknown-influence	AT1G75350	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -110046,7 +110043,7 @@ AT1G45249	unknown-influence	AT1G63840	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G45249	unknown-influence	AT1G64060	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G45249	unknown-influence	AT1G64110	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G45249	unknown-influence	AT1G66180	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G45249	negative-influence	AT1G66350	False	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00608
+AT1G66350	negative-influence	AT1G45249	True	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00608
 AT1G45249	unknown-influence	AT1G68640	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G45249	unknown-influence	AT1G69260	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G45249	unknown-influence	AT1G71030	False	3	unk	binding	ath	0	10.1093/nar/gku1053
@@ -110094,7 +110091,7 @@ AT1G45249	positive-influence	AT2G45660	True	0	act	transcription factor regulatio
 AT1G45249	unknown-influence	AT2G46270	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G45249	unknown-influence	AT2G46500	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G45249	unknown-influence	AT3G01090	False	1	unk	binding	ath	0	10.3389/fpls.2019.00870|10.1093/nar/gkac1000
-AT1G45249	negative-influence	AT3G03450	False	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00608
+AT3G03450	negative-influence	AT1G45249	True	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00608
 AT1G45249	unknown-influence	AT3G04680	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G45249	unknown-influence	AT3G06490	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G45249	unknown-influence	AT3G07360	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -110159,7 +110156,7 @@ AT1G45249	unknown-influence	AT4G31710	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G45249	unknown-influence	AT4G32180	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G45249	unknown-influence	AT4G32910	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G45249	unknown-influence	AT4G33650	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G45249	unknown-influence	AT4G33950	False	1	unk	binding	ath	0	10.1093/nar/gku1053|10.3389/fpls.2019.00870
+AT4G33950	positive-influence	AT1G45249	True	0	act	post-translational modification	ath	0	10.1093/nar/gku1053|10.3389/fpls.2019.00870|skm:rx00569
 AT1G45249	unknown-influence	AT4G34000	False	2	unk	binding	ath	0	10.1093/nar/gkac1000|10.3389/fpls.2019.00870
 AT1G45249	unknown-influence	AT4G35040	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G45249	unknown-influence	AT4G35050	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -110181,7 +110178,7 @@ AT1G45249	unknown-influence	AT5G13220	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G45249	unknown-influence	AT5G13480	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G45249	unknown-influence	AT5G13530	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G45249	unknown-influence	AT5G16510	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G45249	negative-influence	AT5G17490	False	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00608
+AT5G17490	negative-influence	AT1G45249	True	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00608
 AT1G45249	unknown-influence	AT5G19520	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G45249	unknown-influence	AT5G20320	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G45249	negative-influence	AT5G20830	True	1	inh	transcription factor regulation	ath	1	10.1093/molbev/msv058
@@ -114818,7 +114815,7 @@ AT1G48500	unknown-influence	AT2G41370	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G48500	unknown-influence	AT2G43790	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G48500	unknown-influence	AT2G44740	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G48500	unknown-influence	AT2G44840	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G48500	negative-influence	AT2G46510	False	0	inh	post-translational modification	ath	0	10.1093/nar/gkac1000|10.1093/nar/gku1053|10.3389/fpls.2019.00870|skm:rx00872|skm:rx00873|skm:rx00874
+AT2G46510	negative-influence	AT1G48500	True	0	inh	post-translational modification	ath	0	10.1093/nar/gkac1000|10.1093/nar/gku1053|10.3389/fpls.2019.00870|skm:rx00872|skm:rx00873|skm:rx00874
 AT1G48500	unknown-influence	AT2G46830	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G48500	unknown-influence	AT3G01530	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G48500	unknown-influence	AT3G02150	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -117416,7 +117413,7 @@ AT1G49720	unknown-influence	AT1G54830	False	3	unk	binding	ath	0	10.1093/nar/gku1
 AT1G49720	unknown-influence	AT1G59640	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G49720	unknown-influence	AT1G64040	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G49720	unknown-influence	AT1G66340	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G49720	negative-influence	AT1G66350	False	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00608
+AT1G66350	negative-influence	AT1G49720	True	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00608
 AT1G49720	unknown-influence	AT1G67310	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G49720	unknown-influence	AT1G68880	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G49720	unknown-influence	AT1G69260	False	1	unk	binding	ath	0	10.1093/nar/gku1053|10.1186/1471-2105-10-454|10.3389/fpls.2019.00870|10.1093/nar/gkac1000|10.1126/science.1203877
@@ -117556,7 +117553,7 @@ AT1G49720	unknown-influence	AT4G29150	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G49720	unknown-influence	AT4G29940	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G49720	unknown-influence	AT4G33450	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G49720	unknown-influence	AT4G33880	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G49720	unknown-influence	AT4G33950	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
+AT4G33950	positive-influence	AT1G49720	True	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00569
 AT1G49720	unknown-influence	AT4G34000	False	2	unk	binding	ath	0	10.1093/nar/gkac1000|10.3389/fpls.2019.00870
 AT1G49720	unknown-influence	AT4G34390	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G49720	unknown-influence	AT4G34680	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -127886,7 +127883,7 @@ AT1G53910	unknown-influence	AT5G46350	False	3	unk	binding	ath	0	10.1093/nar/gku1
 AT1G53910	unknown-influence	AT5G46760	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G53910	unknown-influence	AT5G48930	True	2	unk	transcription factor regulation	ath	1	10.1104/pp.105.072280
 AT1G53910	unknown-influence	AT5G50915	False	3	unk	binding	ath	0	10.1093/nar/gku1053
-AT1G53910	positive-influence	AT5G51060	False	0	act	transcription factor regulation	ath	1	10.1093/nar/gku1053|skm:rx00702
+AT1G53910	unknown-influence	AT5G51060	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G53910	unknown-influence	AT5G58900	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G53910	unknown-influence	AT5G60410	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G53910	unknown-influence	AT5G62470	False	3	unk	binding	ath	0	10.1093/nar/gku1053
@@ -147088,7 +147085,7 @@ AT1G64280	unknown-influence	AT4G29810	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G64280	unknown-influence	AT4G30200	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G64280	unknown-influence	AT4G31500	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G64280	unknown-influence	AT4G31550	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G64280	unknown-influence	AT4G31800	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
+AT1G64280	unknown-influence	AT4G31800	False	0	unk	binding	ath	0	10.3389/fpls.2019.00870|skm:rx00500
 AT1G64280	unknown-influence	AT4G32040	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G64280	unknown-influence	AT4G33430	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G64280	unknown-influence	AT4G33950	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -147179,7 +147176,6 @@ AT1G64280	positive-influence	CDK|NPR1	False	0	act	binding	ath	0	skm:rx00501
 AT1G64280	negative-influence	EDS1|PAD4	True	0	inh	binding	ath	0	skm:rx00088
 AT1G64280	positive-influence	NPR1|NPR1	False	0	act	binding	ath	0	skm:rx00094
 AT1G64280	positive-influence	NPR1|TGA	False	0	act	binding	ath	0	skm:rx00099
-AT1G64280	positive-influence	NPR1|WRKY18	False	0	act	binding	ath	0	skm:rx00500
 AT1G64300	unknown-influence	AT5G41730	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT1G64310	unknown-influence	AT1G74150	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT1G64310	unknown-influence	AT2G34400	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
@@ -151739,7 +151735,7 @@ AT1G66350	unknown-influence	AT3G10800	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G66350	unknown-influence	AT3G11440	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G66350	negative-influence	AT3G17860	True	0	inh	binding	ath	0	skm:rx00159
 AT1G66350	unknown-influence	AT3G18140	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G66350	negative-influence	AT3G19290	False	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00608
+AT1G66350	negative-influence	AT3G19290	True	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00608
 AT1G66350	unknown-influence	AT3G23240	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G66350	unknown-influence	AT3G26744	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G66350	unknown-influence	AT3G27920	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -170183,7 +170179,7 @@ AT1G73805	positive-influence	AT1G74710	True	0	act	transcription factor regulatio
 AT1G73805	unknown-influence	AT1G76110	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G73805	unknown-influence	AT1G79280	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G73805	unknown-influence	AT1G79700	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G73805	positive-influence	AT1G80840	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00807|skm:rx00816
+AT1G73805	unknown-influence	AT1G80840	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G73805	unknown-influence	AT2G01570	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G73805	unknown-influence	AT2G01940	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G73805	unknown-influence	AT2G01980	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -170194,7 +170190,7 @@ AT1G73805	unknown-influence	AT2G22330	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G73805	unknown-influence	AT2G22490	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G73805	unknown-influence	AT2G22540	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G73805	unknown-influence	AT2G24540	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G73805	positive-influence	AT2G25000	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00808
+AT1G73805	unknown-influence	AT2G25000	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G73805	unknown-influence	AT2G25930	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G73805	unknown-influence	AT2G26670	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G73805	unknown-influence	AT2G27960	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -170234,7 +170230,7 @@ AT1G73805	unknown-influence	AT3G24590	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G73805	unknown-influence	AT3G25070	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G73805	unknown-influence	AT3G26790	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G73805	unknown-influence	AT3G44350	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G73805	positive-influence	AT3G48090	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00771
+AT1G73805	unknown-influence	AT3G48090	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G73805	unknown-influence	AT3G50260	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G73805	unknown-influence	AT3G50630	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G73805	unknown-influence	AT3G50700	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -170243,7 +170239,7 @@ AT1G73805	unknown-influence	AT3G51630	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G73805	unknown-influence	AT3G51770	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G73805	unknown-influence	AT3G51920	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G73805	unknown-influence	AT3G52400	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT1G73805	positive-influence	AT3G52430	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00772
+AT1G73805	unknown-influence	AT3G52430	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G73805	unknown-influence	AT3G54560	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G73805	unknown-influence	AT3G56710	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G73805	unknown-influence	AT3G57130	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -182545,8 +182541,6 @@ AT1G78280	unknown-influence	AT4G20400	False	3	unk	binding	ath	0	10.1093/nar/gku1
 AT1G78280	unknown-influence	AT4G21430	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G78280	unknown-influence	AT5G04240	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT1G78290	positive-influence	AT1G03970	True	0	act	post-translational modification	ath	0	skm:rx00477
-AT1G78290	unknown-influence	AT1G45249	True	0	act/inh	transcription factor regulation	ath	1	skm:rx00610|skm:rx00569
-AT1G78290	unknown-influence	AT1G49720	True	0	act/inh	transcription factor regulation	ath	1	skm:rx00610|skm:rx00569
 AT1G78290	positive-influence	AT1G64280	True	0	act	other	ath	0	skm:rx00097
 AT1G78290	unknown-influence	AT1G78290	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT1G78290	unknown-influence	AT1G78970	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
@@ -182568,7 +182562,6 @@ AT1G78290	negative-influence	AT3G08850	True	0	inh	post-translational modificatio
 AT1G78290	unknown-influence	AT3G10920	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT1G78290	unknown-influence	AT3G16050	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT1G78290	unknown-influence	AT3G18850	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
-AT1G78290	unknown-influence	AT3G19290	True	0	act/inh	transcription factor regulation	ath	1	skm:rx00610|skm:rx00569
 AT1G78290	unknown-influence	AT3G28710	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT1G78290	unknown-influence	AT3G49010	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT1G78290	unknown-influence	AT3G49880	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
@@ -182581,7 +182574,6 @@ AT1G78290	unknown-influence	AT4G26080	False	1	unk	binding	ath	0	10.1093/nar/gku1
 AT1G78290	unknown-influence	AT4G26810	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT1G78290	unknown-influence	AT4G26970	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT1G78290	unknown-influence	AT4G33710	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
-AT1G78290	unknown-influence	AT4G34000	True	0	act/inh	transcription factor regulation	ath	1	skm:rx00610|skm:rx00569
 AT1G78290	negative-influence	AT5G01770	True	0	inh	post-translational modification	ath	0	skm:rx00421
 AT1G78290	unknown-influence	AT5G06420	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT1G78290	unknown-influence	AT5G17000	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
@@ -190463,7 +190455,7 @@ AT1G80840	unknown-influence	AT5G24780	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT1G80840	unknown-influence	AT5G25220	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G80840	unknown-influence	AT5G25350	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G80840	unknown-influence	AT5G25930	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
-AT1G80840	positive-influence	AT5G26920	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00819
+AT1G80840	unknown-influence	AT5G26920	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G80840	unknown-influence	AT5G26980	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G80840	unknown-influence	AT5G35620	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT1G80840	unknown-influence	AT5G35735	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
@@ -191869,7 +191861,7 @@ AT2G01570	unknown-influence	AT2G38470	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT2G01570	unknown-influence	AT2G38560	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G01570	unknown-influence	AT2G39780	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G01570	unknown-influence	AT2G39940	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT2G01570	positive-influence	AT2G40220	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00838|skm:rx00842
+AT2G01570	unknown-influence	AT2G40220	False	0	unk	binding	ath	0	10.3389/fpls.2019.00870|skm:rx00838
 AT2G01570	unknown-influence	AT2G40940	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G01570	unknown-influence	AT2G41070	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G01570	unknown-influence	AT2G41370	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -191920,7 +191912,7 @@ AT2G01570	unknown-influence	AT3G16500	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT2G01570	unknown-influence	AT3G17600	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G01570	negative-influence	AT3G17860	True	0	inh	binding	ath	0	skm:rx00159
 AT2G01570	unknown-influence	AT3G18780	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT2G01570	negative-influence	AT3G19290	False	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00608
+AT2G01570	negative-influence	AT3G19290	True	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00608
 AT2G01570	unknown-influence	AT3G20740	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G01570	unknown-influence	AT3G20770	False	2	unk	binding	ath	0	10.1073/pnas.1603229113|10.3389/fpls.2019.00870
 AT2G01570	unknown-influence	AT3G21175	False	2	unk	binding	ath	0	10.1073/pnas.1603229113|10.1093/nar/gkac1000
@@ -192072,7 +192064,7 @@ AT2G01570	unknown-influence	AT5G13820	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT2G01570	unknown-influence	AT5G13840	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G01570	unknown-influence	AT5G13910	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G01570	unknown-influence	AT5G14250	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT2G01570	negative-influence	AT5G15840	False	0	inh	post-translational modification	ath	0	10.1093/nar/gkac1000|10.3389/fpls.2019.00870|skm:rx00613
+AT2G01570	negative-influence	AT5G15840	True	0	inh	post-translational modification	ath	0	10.1093/nar/gkac1000|10.3389/fpls.2019.00870|skm:rx00613
 AT2G01570	unknown-influence	AT5G15850	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G01570	unknown-influence	AT5G16320	False	2	unk	binding	ath	0	10.1093/nar/gku1053|10.1126/science.1203877
 AT2G01570	unknown-influence	AT5G17330	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -206963,7 +206955,7 @@ AT2G17290	positive-influence	AT3G45810	True	0	act	post-translational modificatio
 AT2G17290	unknown-influence	AT3G48090	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G17290	unknown-influence	AT3G50000	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G17290	unknown-influence	AT3G50360	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT2G17290	positive-influence	AT3G50500	False	0	act	post-translational modification	ath	0	10.1093/nar/gku1053|10.3389/fpls.2019.00870|skm:rx00921|skm:rx00955
+AT2G17290	positive-influence	AT3G50500	True	0	act	post-translational modification	ath	0	10.1093/nar/gku1053|10.3389/fpls.2019.00870|skm:rx00921|skm:rx00955
 AT2G17290	unknown-influence	AT3G50820	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G17290	unknown-influence	AT3G50880	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
 AT2G17290	unknown-influence	AT3G51300	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -207056,7 +207048,7 @@ AT2G17290	unknown-influence	AT4G33010	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT2G17290	unknown-influence	AT4G33050	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G17290	unknown-influence	AT4G33360	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
 AT2G17290	unknown-influence	AT4G33470	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
-AT2G17290	positive-influence	AT4G33950	False	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00923|skm:rx00924|skm:rx00952|skm:rx00953|skm:rx00957|skm:rx00958
+AT2G17290	positive-influence	AT4G33950	True	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00923|skm:rx00924|skm:rx00952|skm:rx00953|skm:rx00957|skm:rx00958
 AT2G17290	unknown-influence	AT4G34000	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G17290	unknown-influence	AT4G34460	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G17290	unknown-influence	AT4G34590	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -207108,7 +207100,7 @@ AT2G17290	unknown-influence	AT5G23720	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT2G17290	unknown-influence	AT5G24270	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G17290	unknown-influence	AT5G25890	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G17290	unknown-influence	AT5G26751	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT2G17290	positive-influence	AT5G26920	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00805
+AT2G17290	unknown-influence	AT5G26920	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G17290	unknown-influence	AT5G27620	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G17290	unknown-influence	AT5G27700	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
 AT2G17290	unknown-influence	AT5G28540	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
@@ -207118,7 +207110,7 @@ AT2G17290	unknown-influence	AT5G37600	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT2G17290	unknown-influence	AT5G37780	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870|10.1186/1471-2164-10-288
 AT2G17290	unknown-influence	AT5G38480	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870|10.1186/1471-2164-10-288
 AT2G17290	unknown-influence	AT5G39510	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT2G17290	positive-influence	AT5G39610	False	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00733
+AT2G17290	positive-influence	AT5G39610	True	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00733
 AT2G17290	unknown-influence	AT5G42020	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
 AT2G17290	unknown-influence	AT5G42190	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870|10.1186/1471-2164-10-288
 AT2G17290	unknown-influence	AT5G42370	False	2	unk	binding	ath	0	10.1093/nar/gku1053|10.1126/science.1251358
@@ -226604,7 +226596,7 @@ AT2G25000	unknown-influence	AT5G20480	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT2G25000	unknown-influence	AT5G20900	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G25000	unknown-influence	AT5G20910	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G25000	unknown-influence	AT5G22570	False	3	unk	binding	ath	0	10.1093/nar/gku1053|10.3389/fpls.2019.00870
-AT2G25000	positive-influence	AT5G26920	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00820
+AT2G25000	unknown-influence	AT5G26920	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G25000	unknown-influence	AT5G27320	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G25000	unknown-influence	AT5G41520	False	2	unk	binding	ath	0	10.1093/nar/gkac1000|10.1093/nar/gku1053|10.1126/science.1203877
 AT2G25000	unknown-influence	AT5G45250	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -228254,7 +228246,7 @@ AT2G25930	unknown-influence	AT2G40750	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT2G25930	unknown-influence	AT2G41310	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G25930	unknown-influence	AT2G42400	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G25930	unknown-influence	AT2G42810	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT2G25930	negative-influence	AT2G43010	False	0	inh	transcription factor regulation	ath	1	10.1093/nar/gkac1000|10.3389/fpls.2019.00870|skm:rx00786
+AT2G25930	unknown-influence	AT2G43010	False	2	unk	binding	ath	0	10.1093/nar/gkac1000|10.3389/fpls.2019.00870
 AT2G25930	unknown-influence	AT2G44950	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G25930	unknown-influence	AT2G46340	False	2	unk	binding	ath	0	10.1093/nar/gkac1000|10.3389/fpls.2019.00870
 AT2G25930	unknown-influence	AT2G46370	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -254520,7 +254512,7 @@ AT2G36270	unknown-influence	AT2G39760	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT2G36270	unknown-influence	AT2G40080	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G36270	unknown-influence	AT2G40140	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G36270	positive-influence	AT2G40170	True	1	act	transcription factor regulation	ath	1	10.1093/molbev/msv058
-AT2G36270	positive-influence	AT2G40220	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00845
+AT2G36270	unknown-influence	AT2G40220	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G36270	unknown-influence	AT2G40330	False	2	unk	binding	ath	0	10.1073/pnas.1603229113|10.3389/fpls.2019.00870
 AT2G36270	unknown-influence	AT2G40750	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G36270	unknown-influence	AT2G41660	False	2	unk	binding	ath	0	10.1073/pnas.1603229113
@@ -265201,7 +265193,7 @@ AT2G40220	positive-influence	AT1G69180	True	1	act	transcription factor regulatio
 AT2G40220	positive-influence	AT2G19450	True	1	act	transcription factor regulation	ath	1	10.1093/molbev/msv058
 AT2G40220	unknown-influence	AT2G21930	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
 AT2G40220	unknown-influence	AT2G23640	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
-AT2G40220	positive-influence	AT2G36270	True	1	act	transcription factor regulation	ath	1	10.1093/molbev/msv058
+AT2G40220	positive-influence	AT2G36270	True	0	act	transcription factor regulation	ath	1	10.1093/molbev/msv058|skm:rx00845
 AT2G40220	positive-influence	AT2G40220	True	1	act	transcription factor regulation	ath	1	10.1093/molbev/msv058|10.1186/1752-0509-4-s2-s2
 AT2G40220	unknown-influence	AT2G41070	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G40220	unknown-influence	AT2G42400	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -265285,7 +265277,7 @@ AT2G40220	unknown-influence	AT5G11510	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT2G40220	unknown-influence	AT5G13080	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G40220	unknown-influence	AT5G13910	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G40220	unknown-influence	AT5G16750	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT2G40220	positive-influence	AT5G17490	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00838|skm:rx00842
+AT2G40220	unknown-influence	AT5G17490	False	0	unk	binding	ath	0	10.3389/fpls.2019.00870|skm:rx00838
 AT2G40220	unknown-influence	AT5G18650	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G40220	unknown-influence	AT5G19720	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
 AT2G40220	unknown-influence	AT5G19790	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -275550,7 +275542,7 @@ AT2G43790	unknown-influence	AT5G25530	False	4	unk	binding	ath	0	10.1186/1471-216
 AT2G43790	unknown-influence	AT5G25930	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G43790	unknown-influence	AT5G26751	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT2G43790	unknown-influence	AT5G26860	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
-AT2G43790	positive-influence	AT5G26920	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00804
+AT2G43790	unknown-influence	AT5G26920	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G43790	unknown-influence	AT5G28640	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G43790	unknown-influence	AT5G28770	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G43790	unknown-influence	AT5G36870	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
@@ -281070,8 +281062,6 @@ AT2G45980	unknown-influence	AT5G26980	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT2G45980	unknown-influence	AT5G39510	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G45980	unknown-influence	AT5G46860	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G45980	unknown-influence	AT5G49540	False	2	unk	binding	ath	0	10.1126/science.1251358
-AT2G46020	negative-influence	AT1G45249	True	0	inh	transcription factor regulation	ath	1	skm:rx00610
-AT2G46020	negative-influence	AT1G49720	True	0	inh	transcription factor regulation	ath	1	skm:rx00610
 AT2G46020	unknown-influence	AT3G01890	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT2G46020	unknown-influence	AT3G06010	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT2G46020	unknown-influence	AT3G10525	False	2	unk	binding	ath	0	10.1093/nar/gkac1000|10.1093/nar/gku1053
@@ -281079,7 +281069,6 @@ AT2G46020	unknown-influence	AT3G12980	False	3	unk	binding	ath	0	10.1093/nar/gku1
 AT2G46020	unknown-influence	AT3G13960	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT2G46020	unknown-influence	AT3G17590	False	1	unk	binding	ath	0	10.1093/nar/gku1053|10.1186/1471-2105-10-454|10.1126/science.1203877
 AT2G46020	unknown-influence	AT3G18524	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT2G46020	negative-influence	AT3G19290	True	0	inh	transcription factor regulation	ath	1	skm:rx00610
 AT2G46020	unknown-influence	AT3G20010	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G46020	unknown-influence	AT3G23050	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G46020	unknown-influence	AT3G33520	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -281094,7 +281083,6 @@ AT2G46020	unknown-influence	AT4G17220	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT2G46020	unknown-influence	AT4G24150	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT2G46020	unknown-influence	AT4G32910	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G46020	unknown-influence	AT4G32980	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT2G46020	negative-influence	AT4G34000	True	0	inh	transcription factor regulation	ath	1	skm:rx00610
 AT2G46020	unknown-influence	AT4G34430	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT2G46020	unknown-influence	AT4G37740	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT2G46020	unknown-influence	AT4G38130	False	3	unk	binding	ath	0	10.1093/nar/gku1053
@@ -282537,7 +282525,7 @@ AT2G46510	unknown-influence	AT3G16500	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT2G46510	unknown-influence	AT3G23210	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G46510	negative-influence	AT3G23240	True	0	inh	transcription factor regulation	ath	1	skm:rx00206
 AT2G46510	unknown-influence	AT3G24650	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT2G46510	negative-influence	AT3G43440	False	0	inh	post-translational modification	ath	0	10.1093/nar/gkac1000|10.1093/nar/gku1053|skm:rx00872|skm:rx00873|skm:rx00874
+AT2G46510	negative-influence	AT3G43440	True	0	inh	post-translational modification	ath	0	10.1093/nar/gkac1000|10.1093/nar/gku1053|skm:rx00872|skm:rx00873|skm:rx00874
 AT2G46510	unknown-influence	AT3G44260	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
 AT2G46510	unknown-influence	AT3G45930	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G46510	unknown-influence	AT3G51960	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -282553,7 +282541,7 @@ AT2G46510	unknown-influence	AT4G14713	False	3	unk	binding	ath	0	10.1093/nar/gku1
 AT2G46510	unknown-influence	AT4G14720	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT2G46510	unknown-influence	AT4G16430	False	3	unk	binding	ath	0	10.1093/nar/gku1053|10.3389/fpls.2019.00870
 AT2G46510	negative-influence	AT4G17500	True	0	inh	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00206
-AT2G46510	negative-influence	AT4G17880	False	0	inh	post-translational modification	ath	0	10.1093/nar/gku1053|10.3389/fpls.2019.00870|skm:rx00880
+AT4G17880	negative-influence	AT2G46510	True	0	inh	post-translational modification	ath	0	10.1093/nar/gku1053|10.3389/fpls.2019.00870|skm:rx00880
 AT2G46510	unknown-influence	AT4G18170	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT2G46510	unknown-influence	AT4G23450	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G46510	unknown-influence	AT4G23810	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -282578,16 +282566,16 @@ AT2G46510	unknown-influence	AT5G11070	True	4	unk	transcription factor regulation
 AT2G46510	unknown-influence	AT5G11260	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G46510	unknown-influence	AT5G11270	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G46510	unknown-influence	AT5G12480	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT2G46510	negative-influence	AT5G13220	True	0	inh	post-translational modification	ath	0	10.1186/1752-0509-4-s2-s2|skm:rx00872|skm:rx00873|skm:rx00874
+AT2G46510	unknown-influence	AT5G13220	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
 AT2G46510	unknown-influence	AT5G17490	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G46510	unknown-influence	AT5G19450	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT2G46510	negative-influence	AT5G20900	False	0	inh	post-translational modification	ath	0	10.1093/nar/gku1053|skm:rx00872|skm:rx00873|skm:rx00874
+AT2G46510	negative-influence	AT5G20900	True	0	inh	post-translational modification	ath	0	10.1093/nar/gku1053|skm:rx00872|skm:rx00873|skm:rx00874
 AT2G46510	unknown-influence	AT5G24590	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G46510	unknown-influence	AT5G26920	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G46510	unknown-influence	AT5G37020	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G46510	unknown-influence	AT5G41315	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G46510	unknown-influence	AT5G44160	False	3	unk	binding	ath	0	10.1093/nar/gku1053
-AT2G46510	negative-influence	AT5G46760	False	0	inh	post-translational modification	ath	0	10.1093/nar/gku1053|10.3389/fpls.2019.00870|skm:rx00879
+AT5G46760	negative-influence	AT2G46510	True	0	inh	post-translational modification	ath	0	10.1093/nar/gku1053|10.3389/fpls.2019.00870|skm:rx00879
 AT2G46510	unknown-influence	AT5G47370	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G46510	unknown-influence	AT5G48560	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G46510	unknown-influence	AT5G53050	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
@@ -285036,7 +285024,7 @@ AT2G47520	unknown-influence	AT5G22540	True	4	unk	transcription factor regulation
 AT2G47520	unknown-influence	AT5G26920	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G47520	unknown-influence	AT5G45420	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT2G47520	unknown-influence	AT5G49520	False	3	unk	binding	ath	0	10.1093/nar/gku1053
-AT2G47520	positive-influence	AT5G51060	False	0	act	transcription factor regulation	ath	1	10.1093/nar/gku1053|skm:rx00702
+AT2G47520	unknown-influence	AT5G51060	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT2G47520	unknown-influence	AT5G52020	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT2G47520	unknown-influence	AT5G57220	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT2G47520	unknown-influence	AT5G59720	False	3	unk	binding	ath	0	10.1093/nar/gku1053
@@ -292628,7 +292616,7 @@ AT3G03450	unknown-influence	AT3G15150	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT3G03450	unknown-influence	AT3G15730	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G03450	negative-influence	AT3G17860	True	0	inh	binding	ath	0	skm:rx00159
 AT3G03450	unknown-influence	AT3G18780	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT3G03450	negative-influence	AT3G19290	False	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00608
+AT3G03450	negative-influence	AT3G19290	True	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00608
 AT3G03450	unknown-influence	AT3G20550	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G03450	unknown-influence	AT3G20740	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G03450	unknown-influence	AT3G23150	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -292734,7 +292722,7 @@ AT3G03450	unknown-influence	AT5G13790	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT3G03450	unknown-influence	AT5G13820	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G03450	unknown-influence	AT5G13840	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G03450	unknown-influence	AT5G14250	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT3G03450	negative-influence	AT5G15840	False	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00613
+AT3G03450	negative-influence	AT5G15840	True	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00613
 AT3G03450	unknown-influence	AT5G15850	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G03450	unknown-influence	AT5G17490	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G03450	unknown-influence	AT5G17690	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -318992,7 +318980,7 @@ AT3G15500	unknown-influence	AT3G15540	True	4	unk	transcription factor regulation
 AT3G15500	unknown-influence	AT3G15760	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
 AT3G15500	unknown-influence	AT3G16500	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G15500	unknown-influence	AT3G17730	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT3G15500	positive-influence	AT3G19290	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00607
+AT3G15500	unknown-influence	AT3G19290	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G15500	unknown-influence	AT3G19580	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
 AT3G15500	unknown-influence	AT3G20310	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G15500	unknown-influence	AT3G21630	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -327052,7 +327040,7 @@ AT3G19290	unknown-influence	AT4G26560	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT3G19290	unknown-influence	AT4G26570	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G19290	unknown-influence	AT4G26950	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT3G19290	unknown-influence	AT4G27280	False	3	unk	binding	ath	0	10.1093/nar/gku1053
-AT3G19290	positive-influence	AT4G27410	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00848|skm:rx00849
+AT3G19290	unknown-influence	AT4G27410	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G19290	unknown-influence	AT4G28910	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G19290	unknown-influence	AT4G29150	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G19290	unknown-influence	AT4G29810	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -327061,7 +327049,7 @@ AT3G19290	unknown-influence	AT4G31920	False	3	unk	binding	ath	0	10.1093/nar/gku1
 AT3G19290	unknown-influence	AT4G33000	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G19290	unknown-influence	AT4G33430	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G19290	unknown-influence	AT4G33450	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT3G19290	unknown-influence	AT4G33950	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
+AT4G33950	positive-influence	AT3G19290	True	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00569
 AT3G19290	unknown-influence	AT4G34000	False	2	unk	binding	ath	0	10.1093/nar/gkac1000|10.3389/fpls.2019.00870
 AT3G19290	unknown-influence	AT4G34390	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G19290	unknown-influence	AT4G34590	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -327093,7 +327081,7 @@ AT3G19290	unknown-influence	AT5G13220	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT3G19290	unknown-influence	AT5G14750	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G19290	unknown-influence	AT5G14960	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G19290	unknown-influence	AT5G15410	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT3G19290	negative-influence	AT5G17490	False	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00608
+AT5G17490	negative-influence	AT3G19290	True	0	inh	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00608
 AT3G19290	unknown-influence	AT5G19000	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G19290	unknown-influence	AT5G19520	False	3	unk	binding	ath	0	10.1093/nar/gku1053
 AT3G19290	unknown-influence	AT5G20900	False	3	unk	binding	ath	0	10.1093/nar/gku1053
@@ -349043,7 +349031,7 @@ AT3G45640	unknown-influence	AT5G25890	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT3G45640	unknown-influence	AT5G25930	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G45640	unknown-influence	AT5G26751	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT3G45640	unknown-influence	AT5G26860	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870|10.1186/1471-2164-10-288
-AT3G45640	positive-influence	AT5G26920	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00804
+AT3G45640	unknown-influence	AT5G26920	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G45640	unknown-influence	AT5G27320	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G45640	unknown-influence	AT5G28210	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G45640	unknown-influence	AT5G36250	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -352897,7 +352885,7 @@ AT3G48090	unknown-influence	AT5G23880	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT3G48090	unknown-influence	AT5G24210	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G48090	unknown-influence	AT5G24590	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G48090	unknown-influence	AT5G25350	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT3G48090	positive-influence	AT5G26920	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00773
+AT3G48090	unknown-influence	AT5G26920	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G48090	unknown-influence	AT5G27320	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G48090	unknown-influence	AT5G39630	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G48090	unknown-influence	AT5G43470	False	1	unk	binding	ath	0	10.3389/fpls.2019.00870|10.1093/nar/gkac1000
@@ -356691,7 +356679,7 @@ AT3G50500	unknown-influence	AT4G02150	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT3G50500	unknown-influence	AT4G03110	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G50500	unknown-influence	AT4G03550	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G50500	unknown-influence	AT4G08500	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT3G50500	positive-influence	AT4G09570	False	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00921|skm:rx00955
+AT4G09570	positive-influence	AT3G50500	True	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00921|skm:rx00955
 AT3G50500	unknown-influence	AT4G11260	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G50500	unknown-influence	AT4G14880	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G50500	unknown-influence	AT4G15900	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -360252,7 +360240,7 @@ AT3G52430	unknown-influence	AT5G24210	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT3G52430	unknown-influence	AT5G24770	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G52430	unknown-influence	AT5G25220	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G52430	unknown-influence	AT5G25890	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT3G52430	positive-influence	AT5G26920	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00774
+AT3G52430	unknown-influence	AT5G26920	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G52430	unknown-influence	AT5G27620	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G52430	unknown-influence	AT5G28770	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G52430	unknown-influence	AT5G37600	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -367852,7 +367840,7 @@ AT3G56400	unknown-influence	AT5G23720	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT3G56400	unknown-influence	AT5G23880	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G56400	unknown-influence	AT5G24110	False	1	unk	binding	ath	0	10.3389/fpls.2019.00870|10.1093/nar/gkac1000
 AT3G56400	unknown-influence	AT5G26860	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT3G56400	positive-influence	AT5G26920	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00759
+AT3G56400	unknown-influence	AT5G26920	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G56400	unknown-influence	AT5G26980	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G56400	unknown-influence	AT5G35750	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G56400	unknown-influence	AT5G39510	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -368821,7 +368809,7 @@ AT3G57040	unknown-influence	AT4G31160	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT3G57040	negative-influence	AT4G31920	True	0	inh	post-translational modification	ath	0	skm:rx00390
 AT3G57040	unknown-influence	AT4G32551	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G57040	unknown-influence	AT4G33650	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT3G57040	positive-influence	AT4G33950	False	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00570
+AT4G33950	positive-influence	AT3G57040	True	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00570
 AT3G57040	unknown-influence	AT4G34000	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G57040	unknown-influence	AT4G34160	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G57040	unknown-influence	AT4G34390	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -375283,7 +375271,7 @@ AT3G61190	unknown-influence	AT5G07300	False	1	unk	binding	ath	0	10.1093/nar/gku1
 AT3G61190	unknown-influence	AT5G10520	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G61190	unknown-influence	AT5G13220	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G61190	unknown-influence	AT5G14870	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT3G61190	positive-influence	AT5G26920	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00824
+AT3G61190	unknown-influence	AT5G26920	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G61190	unknown-influence	AT5G40460	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G61190	unknown-influence	AT5G45250	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G61190	unknown-influence	AT5G45680	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -377957,7 +377945,7 @@ AT3G62980	unknown-influence	AT4G09960	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT3G62980	unknown-influence	AT4G10960	False	4	unk	binding	ath	0	10.1104/pp.18.01216
 AT3G62980	unknown-influence	AT4G11110	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G62980	unknown-influence	AT4G11240	False	4	unk	binding	ath	0	10.1104/pp.18.01216
-AT3G62980	positive-influence	AT4G11260	False	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00731
+AT4G11260	positive-influence	AT3G62980	True	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00731
 AT3G62980	unknown-influence	AT4G12570	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G62980	negative-influence	AT4G14550	True	0	inh	other	ath	0	10.3389/fpls.2019.00870|10.1186/1471-2105-10-454|10.1093/nar/gkac1000|skm:rx00463
 AT3G62980	negative-influence	AT4G14560	True	0	inh	other	ath	0	10.1186/1471-2105-10-454|10.1126/science.1203877|10.3389/fpls.2019.00870|10.1093/nar/gku1053|10.1093/nar/gkac1000|skm:rx00463
@@ -377968,7 +377956,7 @@ AT3G62980	unknown-influence	AT4G16250	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT3G62980	unknown-influence	AT4G18960	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G62980	unknown-influence	AT4G22910	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G62980	unknown-influence	AT4G22930	False	4	unk	binding	ath	0	10.1104/pp.18.01216
-AT3G62980	positive-influence	AT4G23570	False	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00731
+AT4G23570	positive-influence	AT3G62980	True	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00731
 AT3G62980	unknown-influence	AT4G24972	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G62980	unknown-influence	AT4G26700	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT3G62980	unknown-influence	AT4G27180	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -380952,7 +380940,7 @@ AT4G01370	unknown-influence	AT4G24540	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT4G01370	unknown-influence	AT4G24580	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G01370	unknown-influence	AT4G24740	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G01370	unknown-influence	AT4G25340	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT4G01370	positive-influence	AT4G26070	False	0	act	post-translational modification	ath	0	10.1093/nar/gku1053|10.1126/science.1203659|10.1186/1471-2105-10-454|10.3389/fpls.2019.00870|10.1126/science.1203877|10.1186/1471-2164-10-288|skm:rx00714
+AT4G01370	unknown-influence	AT4G26070	False	1	unk	binding	ath	0	10.1093/nar/gku1053|10.1126/science.1203659|10.1186/1471-2105-10-454|10.3389/fpls.2019.00870|10.1126/science.1203877|10.1186/1471-2164-10-288
 AT4G01370	unknown-influence	AT4G26090	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G01370	unknown-influence	AT4G26110	False	3	unk	binding	ath	0	10.1186/1471-2164-10-288
 AT4G01370	unknown-influence	AT4G26160	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -380967,7 +380955,7 @@ AT4G01370	unknown-influence	AT4G28910	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT4G01370	unknown-influence	AT4G29220	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G01370	unknown-influence	AT4G29340	False	3	unk	binding	ath	0	10.1186/1471-2164-10-288
 AT4G01370	unknown-influence	AT4G29350	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
-AT4G01370	positive-influence	AT4G29810	False	0	act	post-translational modification	ath	0	10.1093/nar/gku1053|10.1186/1471-2105-10-454|10.3389/fpls.2019.00870|10.1126/science.1203877|10.1186/1471-2164-10-288|skm:rx00908
+AT4G01370	unknown-influence	AT4G29810	False	1	unk	binding	ath	0	10.1093/nar/gku1053|10.1186/1471-2105-10-454|10.3389/fpls.2019.00870|10.1126/science.1203877|10.1186/1471-2164-10-288
 AT4G01370	unknown-influence	AT4G30190	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
 AT4G01370	unknown-influence	AT4G31170	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G01370	unknown-influence	AT4G31720	False	3	unk	binding	ath	0	10.1186/1471-2164-10-288
@@ -385149,7 +385137,7 @@ AT4G04700	unknown-influence	AT4G33430	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT4G04700	unknown-influence	AT4G33470	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
 AT4G04700	unknown-influence	AT4G33650	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT4G04700	unknown-influence	AT4G33710	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
-AT4G04700	positive-influence	AT4G33950	False	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00915
+AT4G04700	positive-influence	AT4G33950	True	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00915
 AT4G04700	unknown-influence	AT4G34430	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT4G04700	unknown-influence	AT4G35420	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
 AT4G04700	unknown-influence	AT4G35520	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
@@ -388202,12 +388190,12 @@ AT4G09570	unknown-influence	AT4G32530	False	1	unk	binding	ath	0	10.1093/nar/gku1
 AT4G09570	unknown-influence	AT4G33050	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G09570	unknown-influence	AT4G33360	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
 AT4G09570	unknown-influence	AT4G33470	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
-AT4G09570	positive-influence	AT4G33950	False	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00923|skm:rx00924|skm:rx00952|skm:rx00953|skm:rx00957|skm:rx00958
+AT4G09570	positive-influence	AT4G33950	True	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00923|skm:rx00924|skm:rx00952|skm:rx00953|skm:rx00957|skm:rx00958
 AT4G09570	unknown-influence	AT4G34210	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G09570	unknown-influence	AT4G34230	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT4G09570	unknown-influence	AT4G34590	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G09570	unknown-influence	AT4G35420	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
-AT4G09570	positive-influence	AT4G35900	False	0	act	post-translational modification	ath	0	10.1093/nar/gkac1000|10.3389/fpls.2019.00870|skm:rx01012
+AT4G09570	positive-influence	AT4G35900	True	0	act	post-translational modification	ath	0	10.1093/nar/gkac1000|10.3389/fpls.2019.00870|skm:rx01012
 AT4G09570	unknown-influence	AT4G36070	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT4G09570	unknown-influence	AT4G36450	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
 AT4G09570	unknown-influence	AT4G37640	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -388244,7 +388232,7 @@ AT4G09570	unknown-influence	AT5G22570	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT4G09570	unknown-influence	AT5G23320	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G09570	unknown-influence	AT5G23580	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT4G09570	unknown-influence	AT5G23860	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT4G09570	positive-influence	AT5G26920	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00805
+AT4G09570	unknown-influence	AT5G26920	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G09570	unknown-influence	AT5G27320	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G09570	unknown-influence	AT5G27700	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
 AT4G09570	unknown-influence	AT5G28540	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
@@ -388289,7 +388277,7 @@ AT4G09570	unknown-influence	AT5G65200	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT4G09570	unknown-influence	AT5G65430	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870|10.1186/1471-2164-10-288
 AT4G09570	unknown-influence	AT5G66210	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT4G09570	unknown-influence	AT5G66730	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT4G09570	positive-influence	AT5G66880	False	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00922|skm:rx00951|skm:rx00956
+AT4G09570	positive-influence	AT5G66880	True	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00922|skm:rx00951|skm:rx00956
 AT4G09570	unknown-influence	AT5G67300	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G09570	unknown-influence	ATCG00180	False	1	unk	binding	ath	0	10.1093/nar/gku1053|10.1186/1471-2105-10-454|10.1093/nar/gkac1000|10.1126/science.1203877
 AT4G09580	unknown-influence	AT4G12000	False	3	unk	binding	ath	0	10.1093/nar/gku1053
@@ -391313,7 +391301,7 @@ AT4G12720	unknown-influence	AT5G23670	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT4G12720	unknown-influence	AT5G23860	False	1	unk	binding	ath	0	10.3389/fpls.2019.00870|10.1093/nar/gkac1000
 AT4G12720	unknown-influence	AT5G24110	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G12720	unknown-influence	AT5G25780	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT4G12720	positive-influence	AT5G26920	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00821
+AT4G12720	unknown-influence	AT5G26920	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G12720	unknown-influence	AT5G40280	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G12720	unknown-influence	AT5G42380	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G12720	unknown-influence	AT5G45110	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -395615,9 +395603,9 @@ AT4G16420	unknown-influence	AT5G65460	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT4G16420	unknown-influence	AT5G67500	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT4G16430	negative-influence	AT3G23240	True	0	inh	transcription factor regulation	ath	1	skm:rx00206
 AT4G16430	negative-influence	AT4G17500	True	0	inh	transcription factor regulation	ath	1	skm:rx00206
-AT4G16430	negative-influence	AT4G17880	False	0	inh	post-translational modification	ath	0	10.1093/nar/gku1053|10.3389/fpls.2019.00870|skm:rx00880
+AT4G17880	negative-influence	AT4G16430	True	0	inh	post-translational modification	ath	0	10.1093/nar/gku1053|10.3389/fpls.2019.00870|skm:rx00880
 AT4G16430	unknown-influence	AT5G10570	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT4G16430	negative-influence	AT5G46760	False	0	inh	post-translational modification	ath	0	10.1093/nar/gku1053|10.3389/fpls.2019.00870|skm:rx00879
+AT5G46760	negative-influence	AT4G16430	True	0	inh	post-translational modification	ath	0	10.1093/nar/gku1053|10.3389/fpls.2019.00870|skm:rx00879
 AT4G16430	unknown-influence	AT5G46830	False	3	unk	binding	ath	0	10.1093/nar/gku1053|10.3389/fpls.2019.00870
 AT4G16430	unknown-influence	AT5G51780	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G16440	unknown-influence	AT4G31720	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
@@ -403400,7 +403388,7 @@ AT4G23650	unknown-influence	AT4G33050	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT4G23650	unknown-influence	AT4G33360	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
 AT4G23650	unknown-influence	AT4G33430	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G23650	unknown-influence	AT4G33470	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
-AT4G23650	positive-influence	AT4G33950	False	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00918|skm:rx00919
+AT4G23650	positive-influence	AT4G33950	True	0	act	post-translational modification	ath	0	10.3389/fpls.2019.00870|skm:rx00918|skm:rx00919
 AT4G23650	unknown-influence	AT4G34000	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G23650	unknown-influence	AT4G34440	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G23650	unknown-influence	AT4G35000	False	1	unk	binding	ath	0	10.3389/fpls.2019.00870|10.1093/nar/gkac1000
@@ -406418,7 +406406,7 @@ AT4G26070	unknown-influence	AT2G43790	True	1	phosphorylation	post-translational 
 AT4G26070	unknown-influence	AT2G46070	True	1	phosphorylation	post-translational modification	ath	0	10.1093/nar/gkac1000
 AT4G26070	unknown-influence	AT3G45640	True	1	phosphorylation	post-translational modification	ath	0	10.1093/nar/gkac1000
 AT4G26070	unknown-influence	AT3G59790	True	1	phosphorylation	post-translational modification	ath	0	10.1093/nar/gkac1000
-AT4G26070	unknown-influence	AT4G01370	True	1	phosphorylation	post-translational modification	ath	0	10.1093/nar/gkac1000
+AT4G26070	positive-influence	AT4G01370	True	0	act	post-translational modification	ath	0	10.1093/nar/gkac1000|skm:rx00714
 AT4G26070	unknown-influence	AT4G11330	True	1	phosphorylation	post-translational modification	ath	0	10.1093/nar/gkac1000
 AT4G26070	unknown-influence	AT4G26070	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
 AT4G26070	unknown-influence	AT4G26160	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -411141,7 +411129,7 @@ AT4G29810	unknown-influence	AT2G46070	True	1	phosphorylation	post-translational 
 AT4G29810	unknown-influence	AT3G18040	True	1	phosphorylation	post-translational modification	ath	0	10.1093/nar/gkac1000
 AT4G29810	unknown-influence	AT3G45640	True	1	phosphorylation	post-translational modification	ath	0	10.1093/nar/gkac1000
 AT4G29810	unknown-influence	AT3G59790	True	1	phosphorylation	post-translational modification	ath	0	10.1093/nar/gkac1000
-AT4G29810	unknown-influence	AT4G01370	True	1	phosphorylation	post-translational modification	ath	0	10.1093/nar/gkac1000
+AT4G29810	positive-influence	AT4G01370	True	0	act	post-translational modification	ath	0	10.1093/nar/gkac1000|skm:rx00908
 AT4G29810	unknown-influence	AT4G11330	True	1	phosphorylation	post-translational modification	ath	0	10.1093/nar/gkac1000
 AT4G29810	unknown-influence	AT4G29810	False	4	unk	binding	ath	0	10.1186/1471-2164-10-288
 AT4G29810	unknown-influence	AT4G30480	False	1	unk	binding	ath	0	10.1186/1471-2105-10-454
@@ -413860,7 +413848,7 @@ AT4G31800	unknown-influence	AT1G31130	True	4	unk	transcription factor regulation
 AT4G31800	unknown-influence	AT1G32920	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
 AT4G31800	unknown-influence	AT1G35140	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
 AT4G31800	unknown-influence	AT1G50740	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
-AT4G31800	positive-influence	AT1G64280	True	0	act	transcription factor regulation	ath	1	skm:rx00309|skm:rx00500|10.1093/molbev/msv058
+AT4G31800	positive-influence	AT1G64280	True	0	act	transcription factor regulation	ath	1	10.1093/molbev/msv058|skm:rx00309
 AT4G31800	unknown-influence	AT1G66160	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
 AT4G31800	unknown-influence	AT1G69840	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
 AT4G31800	unknown-influence	AT1G72520	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
@@ -413954,7 +413942,6 @@ AT4G31800	unknown-influence	AT5G61210	False	3	unk	binding	ath	0	10.3389/fpls.201
 AT4G31800	unknown-influence	AT5G64660	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
 AT4G31800	unknown-influence	AT5G65300	True	4	unk	transcription factor regulation	ath	1	10.1186/1752-0509-4-s2-s2
 AT4G31800	unknown-influence	AT5G66570	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT4G31800	positive-influence	NPR1|WRKY18	False	0	act	binding	ath	0	skm:rx00500
 AT4G31810	unknown-influence	AT5G03740	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G31810	unknown-influence	AT5G35910	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G31810	unknown-influence	AT5G39840	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -416092,7 +416079,7 @@ AT4G33430	unknown-influence	AT5G20480	False	1	unk	binding	ath	0	10.1038/nature25
 AT4G33430	unknown-influence	AT5G20730	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G33430	unknown-influence	AT5G22570	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G33430	unknown-influence	AT5G25930	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
-AT4G33430	positive-influence	AT5G26920	False	0	act	transcription factor regulation	ath	1	10.3389/fpls.2019.00870|skm:rx00798
+AT4G33430	unknown-influence	AT5G26920	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G33430	unknown-influence	AT5G35620	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G33430	unknown-influence	AT5G40440	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G33430	unknown-influence	AT5G41070	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -416547,14 +416534,11 @@ AT4G33945	unknown-influence	AT5G09800	False	2	unk	binding	ath	0	10.1093/nar/gkac
 AT4G33945	unknown-influence	AT5G16870	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454
 AT4G33950	positive-influence	AT1G03970	True	0	act	post-translational modification	ath	0	skm:rx00477
 AT4G33950	unknown-influence	AT1G12480	True	1	phosphorylation	post-translational modification	ath	0	10.1093/nar/gkac1000
-AT4G33950	unknown-influence	AT1G45249	True	0	act/inh	transcription factor regulation	ath	1	skm:rx00610|skm:rx00569|10.1093/nar/gkac1000
-AT4G33950	unknown-influence	AT1G49720	True	0	act/inh	transcription factor regulation	ath	1	skm:rx00610|skm:rx00569
+AT4G33950	unknown-influence	AT1G45249	True	0	act/inh	transcription factor regulation	ath	1	10.1093/nar/gkac1000|skm:rx00610
 AT4G33950	unknown-influence	AT1G64060	True	1	phosphorylation	post-translational modification	ath	0	10.1093/nar/gkac1000
 AT4G33950	positive-influence	AT1G64280	True	0	act	other	ath	0	skm:rx00097
 AT4G33950	negative-influence	AT3G08850	True	0	inh	post-translational modification	ath	0	skm:rx00421
-AT4G33950	unknown-influence	AT3G19290	True	0	act/inh	transcription factor regulation	ath	1	skm:rx00610|skm:rx00569
 AT4G33950	unknown-influence	AT3G53420	True	1	phosphorylation	post-translational modification	ath	0	10.1093/nar/gkac1000
-AT4G33950	unknown-influence	AT4G34000	True	0	act/inh	transcription factor regulation	ath	1	skm:rx00610|skm:rx00569
 AT4G33950	unknown-influence	AT4G34460	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
 AT4G33950	unknown-influence	AT4G35090	False	3	unk	binding	ath	0	10.1186/1471-2105-10-454|10.3389/fpls.2019.00870
 AT4G33950	unknown-influence	AT4G35620	False	3	unk	binding	ath	0	10.3389/fpls.2019.00870
@@ -488043,7 +488027,6 @@ SA	unknown-influence	AT1G64280	True	0	act/inh	binding	ath	0	skm:rx00114|skm:rx00
 SA	negative-influence	AT4G35090	True	0	inh	binding	ath	0	skm:rx00311
 SA	positive-influence	CDK|NPR1	False	0	act	binding	ath	0	skm:rx00501
 SA	positive-influence	MeSA	True	0	act	other	ath	0	skm:rx00083
-SA	positive-influence	NPR1|WRKY18	False	0	act	binding	ath	0	skm:rx00500
 SA	positive-influence	SA-Asp	True	0	act	other	ath	0	skm:rx00419
 SA	positive-influence	SAG	True	0	act	other	ath	0	skm:rx00086
 SAH	positive-influence	L-homo-cys	True	0	act	other	ath	0	skm:rx00594
@@ -488332,9 +488315,21 @@ AT5G05870	negative-influence	iP	True	0	inh	other	ath	0	skm:rx00372
 AT2G36800	negative-influence	iP	True	0	inh	other	ath	0	skm:rx00372
 AT1G22400	negative-influence	iP	True	0	inh	other	ath	0	skm:rx00372
 AT2G36750	negative-influence	iP	True	0	inh	other	ath	0	skm:rx00372
+AT1G64280	positive-influence	NPR1|WRKY18	True	0	act	binding	ath	0	skm:rx00500
+AT4G31800	positive-influence	NPR1|WRKY18	True	0	act	binding	ath	0	skm:rx00500
+SA	positive-influence	NPR1|WRKY18	True	0	act	binding	ath	0	skm:rx00500
 AT4G31800	unknown-influence	AT5G63610	False	0	unk	binding	ath	0	skm:rx00502
 AT5G63610	positive-influence	CDK|WRKY6,18	True	0	act	binding	ath	0	skm:rx00502
 AT4G31800	positive-influence	CDK|WRKY6,18	True	0	act	binding	ath	0	skm:rx00502
+AT4G33950	positive-influence	AT4G34000	True	0	act	post-translational modification	ath	0	skm:rx00569
+AT1G10940	positive-influence	AT1G49720	True	0	act	post-translational modification	ath	0	skm:rx00569
+AT1G10940	positive-influence	AT3G19290	True	0	act	post-translational modification	ath	0	skm:rx00569
+AT1G10940	positive-influence	AT4G34000	True	0	act	post-translational modification	ath	0	skm:rx00569
+AT1G10940	positive-influence	AT1G45249	True	0	act	post-translational modification	ath	0	skm:rx00569
+AT1G78290	positive-influence	AT1G49720	True	0	act	post-translational modification	ath	0	skm:rx00569
+AT1G78290	positive-influence	AT3G19290	True	0	act	post-translational modification	ath	0	skm:rx00569
+AT1G78290	positive-influence	AT4G34000	True	0	act	post-translational modification	ath	0	skm:rx00569
+AT1G78290	positive-influence	AT1G45249	True	0	act	post-translational modification	ath	0	skm:rx00569
 AT4G33950	positive-influence	AT1G59940	True	0	act	post-translational modification	ath	0	skm:rx00570
 AT4G33950	positive-influence	AT2G40670	True	0	act	post-translational modification	ath	0	skm:rx00570
 AT4G33950	positive-influence	AT1G74890	True	0	act	post-translational modification	ath	0	skm:rx00570
@@ -488363,6 +488358,7 @@ AT3G14230	positive-influence	AT1G77120	True	0	act	transcription factor regulatio
 AT3G16770	positive-influence	AT1G77120	True	0	act	transcription factor regulation	ath	1	skm:rx00598
 AT2G47520	positive-influence	AT1G77120	True	0	act	transcription factor regulation	ath	1	skm:rx00598
 AT1G49720	positive-influence	AT3G15500	True	0	act	transcription factor regulation	ath	1	skm:rx00607
+AT3G19290	positive-influence	AT3G15500	True	0	act	transcription factor regulation	ath	1	skm:rx00607
 AT4G34000	positive-influence	AT3G15500	True	0	act	transcription factor regulation	ath	1	skm:rx00607
 AT1G45249	positive-influence	AT3G15500	True	0	act	transcription factor regulation	ath	1	skm:rx00607
 AT5G17490	negative-influence	AT1G49720	True	0	inh	post-translational modification	ath	0	skm:rx00608
@@ -488375,6 +488371,20 @@ AT2G01570	negative-influence	AT1G49720	True	0	inh	post-translational modificatio
 AT2G01570	negative-influence	AT4G34000	True	0	inh	post-translational modification	ath	0	skm:rx00608
 AT2G01570	negative-influence	AT1G45249	True	0	inh	post-translational modification	ath	0	skm:rx00608
 AT1G66350	negative-influence	AT4G34000	True	0	inh	post-translational modification	ath	0	skm:rx00608
+AT4G33950	negative-influence	AT1G49720	True	0	inh	transcription factor regulation	ath	1	skm:rx00610
+AT4G33950	negative-influence	AT3G19290	True	0	inh	transcription factor regulation	ath	1	skm:rx00610
+AT4G33950	negative-influence	AT4G34000	True	0	inh	transcription factor regulation	ath	1	skm:rx00610
+AT1G10940	negative-influence	AT3G19290	True	0	inh	transcription factor regulation	ath	1	skm:rx00610
+AT1G10940	negative-influence	AT4G34000	True	0	inh	transcription factor regulation	ath	1	skm:rx00610
+AT1G10940	negative-influence	AT1G45249	True	0	inh	transcription factor regulation	ath	1	skm:rx00610
+AT1G78290	negative-influence	AT1G49720	True	0	inh	transcription factor regulation	ath	1	skm:rx00610
+AT1G78290	negative-influence	AT3G19290	True	0	inh	transcription factor regulation	ath	1	skm:rx00610
+AT1G78290	negative-influence	AT4G34000	True	0	inh	transcription factor regulation	ath	1	skm:rx00610
+AT1G78290	negative-influence	AT1G45249	True	0	inh	transcription factor regulation	ath	1	skm:rx00610
+AT2G46020	negative-influence	AT1G49720	True	0	inh	transcription factor regulation	ath	1	skm:rx00610
+AT2G46020	negative-influence	AT3G19290	True	0	inh	transcription factor regulation	ath	1	skm:rx00610
+AT2G46020	negative-influence	AT4G34000	True	0	inh	transcription factor regulation	ath	1	skm:rx00610
+AT2G46020	negative-influence	AT1G45249	True	0	inh	transcription factor regulation	ath	1	skm:rx00610
 AT5G17490	negative-influence	AT5G15840	True	0	inh	post-translational modification	ath	0	skm:rx00613
 AT1G14920	negative-influence	AT5G15840	True	0	inh	post-translational modification	ath	0	skm:rx00613
 AT1G66350	negative-influence	AT5G15840	True	0	inh	post-translational modification	ath	0	skm:rx00613
@@ -488387,6 +488397,7 @@ CML|Ca2+	positive-influence	AT1G20620	True	0	act	post-translational modification
 CML|Ca2+	positive-influence	AT1G20630	True	0	act	post-translational modification	ath	0	skm:rx00701
 CML|Ca2+	positive-influence	AT4G35090	True	0	act	post-translational modification	ath	0	skm:rx00701
 AT1G53910	positive-influence	AT1G64060	True	0	act	transcription factor regulation	ath	1	skm:rx00702
+AT1G53910	positive-influence	AT5G51060	True	0	act	transcription factor regulation	ath	1	skm:rx00702
 AT1G53910	positive-influence	AT5G60010	True	0	act	transcription factor regulation	ath	1	skm:rx00702
 AT1G53910	positive-influence	AT1G19230	True	0	act	transcription factor regulation	ath	1	skm:rx00702
 AT1G53910	positive-influence	AT1G09090	True	0	act	transcription factor regulation	ath	1	skm:rx00702
@@ -488426,6 +488437,7 @@ AT3G16770	positive-influence	AT4G11230	True	0	act	transcription factor regulatio
 AT3G16770	positive-influence	AT4G25090	True	0	act	transcription factor regulation	ath	1	skm:rx00702
 AT3G16770	positive-influence	AT5G47910	True	0	act	transcription factor regulation	ath	1	skm:rx00702
 AT2G47520	positive-influence	AT1G64060	True	0	act	transcription factor regulation	ath	1	skm:rx00702
+AT2G47520	positive-influence	AT5G51060	True	0	act	transcription factor regulation	ath	1	skm:rx00702
 AT2G47520	positive-influence	AT5G60010	True	0	act	transcription factor regulation	ath	1	skm:rx00702
 AT2G47520	positive-influence	AT1G19230	True	0	act	transcription factor regulation	ath	1	skm:rx00702
 AT2G47520	positive-influence	AT1G09090	True	0	act	transcription factor regulation	ath	1	skm:rx00702
@@ -488472,6 +488484,7 @@ AT3G20770	positive-influence	EIN3|NPR1	True	0	act	binding	ath	0	skm:rx00711
 AT2G27050	positive-influence	EIN3|NPR1	True	0	act	binding	ath	0	skm:rx00711
 AT1G64280	positive-influence	EIN3|NPR1	True	0	act	binding	ath	0	skm:rx00711
 EIN3|NPR1	positive-influence	AT5G39610	True	0	act	transcription factor regulation	ath	1	skm:rx00712
+AT5G11260	positive-influence	AT1G28370	True	0	act	transcription factor regulation	ath	1	skm:rx00715
 AT1G28370	negative-influence	AT3G61510	True	0	inh	transcription factor regulation	ath	1	skm:rx00716
 AT1G28370	negative-influence	AT4G08040	True	0	inh	transcription factor regulation	ath	1	skm:rx00716
 AT1G28370	negative-influence	AT4G37770	True	0	inh	transcription factor regulation	ath	1	skm:rx00716
@@ -488567,6 +488580,7 @@ AT1G68100	positive-influence	12-OH-JA	True	0	act	other	ath	0	skm:rx00757
 AT1G51760	negative-influence	12-OH-JA-Ile	True	0	inh	other	ath	0	skm:rx00757
 AT1G68100	negative-influence	12-OH-JA-Ile	True	0	inh	other	ath	0	skm:rx00757
 AT1G73805	positive-influence	AT3G56400	True	0	act	transcription factor regulation	ath	1	skm:rx00758
+AT5G26920	positive-influence	AT3G56400	True	0	act	transcription factor regulation	ath	1	skm:rx00759
 AT1G73805	positive-influence	AT4G39030	True	0	act	transcription factor regulation	ath	1	skm:rx00760
 AT5G26920	positive-influence	AT4G39030	True	0	act	transcription factor regulation	ath	1	skm:rx00761
 AT1G73805	positive-influence	AT1G64280	True	0	act	transcription factor regulation	ath	1	skm:rx00762
@@ -488577,6 +488591,10 @@ AT1G73805	positive-influence	AT5G13320	True	0	act	transcription factor regulatio
 AT5G26920	positive-influence	AT1G19250	True	0	act	transcription factor regulation	ath	1	skm:rx00768
 AT5G26920	positive-influence	AT2G13810	True	0	act	transcription factor regulation	ath	1	skm:rx00769
 AT5G26920	positive-influence	AT5G13320	True	0	act	transcription factor regulation	ath	1	skm:rx00770
+AT1G73805	positive-influence	AT3G48090	True	0	act	transcription factor regulation	ath	1	skm:rx00771
+AT1G73805	positive-influence	AT3G52430	True	0	act	transcription factor regulation	ath	1	skm:rx00772
+AT5G26920	positive-influence	AT3G48090	True	0	act	transcription factor regulation	ath	1	skm:rx00773
+AT5G26920	positive-influence	AT3G52430	True	0	act	transcription factor regulation	ath	1	skm:rx00774
 AT2G04030	unknown-influence	AT3G21640	False	0	unk	binding	ath	0	skm:rx00775
 AT3G21640	unknown-influence	AT5G56030	False	0	unk	binding	ath	0	skm:rx00775
 AT3G21640	unknown-influence	AT4G24190	False	0	unk	binding	ath	0	skm:rx00775
@@ -488602,6 +488620,7 @@ AT5G37780	positive-influence	FKBP42|CAM	True	0	act	binding	ath	0	skm:rx00782
 AT3G21640	positive-influence	FKBP42|CAM	True	0	act	binding	ath	0	skm:rx00782
 AT1G73805	positive-influence	AT4G33430	True	0	act	transcription factor regulation	ath	1	skm:rx00784
 Heat	negative-influence	AT2G25930	True	0	inh	post-translational modification	ath	0	skm:rx00785
+AT2G25930	negative-influence	AT2G43010	True	0	inh	transcription factor regulation	ath	1	skm:rx00786
 AT4G17615	positive-influence	CBL1|CIPK1	True	0	act	binding	ath	0	skm:rx00789
 AT3G17510	positive-influence	CBL1|CIPK1	True	0	act	binding	ath	0	skm:rx00789
 AT3G17510	positive-influence	CBL9|CIPK1	True	0	act	binding	ath	0	skm:rx00790
@@ -488620,16 +488639,24 @@ AT1G73805	positive-influence	AT3G10660	True	0	act	transcription factor regulatio
 AT1G73805	positive-influence	AT1G35670	True	0	act	transcription factor regulation	ath	1	skm:rx00797
 AT1G73805	positive-influence	AT4G09570	True	0	act	transcription factor regulation	ath	1	skm:rx00797
 AT1G73805	positive-influence	AT5G04870	True	0	act	transcription factor regulation	ath	1	skm:rx00797
+AT5G26920	positive-influence	AT4G33430	True	0	act	transcription factor regulation	ath	1	skm:rx00798
 AT5G26920	positive-influence	AT2G13790	True	0	act	transcription factor regulation	ath	1	skm:rx00799
 AT5G26920	positive-influence	AT4G34460	True	0	act	transcription factor regulation	ath	1	skm:rx00800
 AT5G26920	positive-influence	AT2G39660	True	0	act	transcription factor regulation	ath	1	skm:rx00801
 AT5G26920	positive-influence	AT4G08500	True	0	act	transcription factor regulation	ath	1	skm:rx00802
 AT5G26920	positive-influence	AT1G51660	True	0	act	transcription factor regulation	ath	1	skm:rx00803
 AT5G26920	positive-influence	AT3G21220	True	0	act	transcription factor regulation	ath	1	skm:rx00803
+AT5G26920	positive-influence	AT3G45640	True	0	act	transcription factor regulation	ath	1	skm:rx00804
+AT5G26920	positive-influence	AT2G43790	True	0	act	transcription factor regulation	ath	1	skm:rx00804
+AT5G26920	positive-influence	AT2G17290	True	0	act	transcription factor regulation	ath	1	skm:rx00805
 AT5G26920	positive-influence	AT4G35310	True	0	act	transcription factor regulation	ath	1	skm:rx00805
 AT5G26920	positive-influence	AT3G10660	True	0	act	transcription factor regulation	ath	1	skm:rx00805
+AT5G26920	positive-influence	AT1G35670	True	0	act	transcription factor regulation	ath	1	skm:rx00805
+AT5G26920	positive-influence	AT4G09570	True	0	act	transcription factor regulation	ath	1	skm:rx00805
 AT5G26920	positive-influence	AT5G04870	True	0	act	transcription factor regulation	ath	1	skm:rx00805
 AT1G73805	positive-influence	AT3G46510	True	0	act	transcription factor regulation	ath	1	skm:rx00806|skm:rx00815
+AT1G73805	positive-influence	AT1G80840	True	0	act	transcription factor regulation	ath	1	skm:rx00807|skm:rx00816
+AT1G73805	positive-influence	AT2G25000	True	0	act	transcription factor regulation	ath	1	skm:rx00808
 AT1G73805	positive-influence	AT2G04450	True	0	act	transcription factor regulation	ath	1	skm:rx00809
 AT1G73805	positive-influence	AT4G12720	True	0	act	transcription factor regulation	ath	1	skm:rx00810
 AT1G73805	positive-influence	AT1G11310	True	0	act	transcription factor regulation	ath	1	skm:rx00811
@@ -488638,8 +488665,12 @@ AT1G73805	positive-influence	AT3G61190	True	0	act	transcription factor regulatio
 AT1G73805	positive-influence	AT2G45760	True	0	act	transcription factor regulation	ath	1	skm:rx00814
 AT5G26920	positive-influence	AT2G04450	True	0	act	transcription factor regulation	ath	1	skm:rx00817
 AT5G26920	positive-influence	AT3G46510	True	0	act	transcription factor regulation	ath	1	skm:rx00818
+AT5G26920	positive-influence	AT1G80840	True	0	act	transcription factor regulation	ath	1	skm:rx00819
+AT5G26920	positive-influence	AT2G25000	True	0	act	transcription factor regulation	ath	1	skm:rx00820
+AT5G26920	positive-influence	AT4G12720	True	0	act	transcription factor regulation	ath	1	skm:rx00821
 AT5G26920	positive-influence	AT1G11310	True	0	act	transcription factor regulation	ath	1	skm:rx00822
 AT5G26920	positive-influence	AT5G61900	True	0	act	transcription factor regulation	ath	1	skm:rx00823
+AT5G26920	positive-influence	AT3G61190	True	0	act	transcription factor regulation	ath	1	skm:rx00824
 AT5G26920	positive-influence	AT2G45760	True	0	act	transcription factor regulation	ath	1	skm:rx00825
 Heat	negative-influence	AT2G18790	True	0	inh	post-translational modification	ath	0	skm:rx00826
 AT2G04030	unknown-influence	AT3G25230	False	0	unk	binding	ath	0	skm:rx00827
@@ -488710,8 +488741,10 @@ AT2G01570	positive-influence	ABI4|RGL2	True	0	act	binding	ath	0	skm:rx00838
 AT1G66350	positive-influence	ABI4|RGL2	True	0	act	binding	ath	0	skm:rx00838
 AT2G18790	negative-influence	AT1G09530	True	0	inh	post-translational modification	ath	0	skm:rx00840
 red light	positive-influence	AT5G11260	True	0	act	post-translational modification	ath	0	skm:rx00841
+AT2G40220	positive-influence	AT5G17490	True	0	act	transcription factor regulation	ath	1	skm:rx00842
 AT2G40220	positive-influence	AT3G03450	True	0	act	transcription factor regulation	ath	1	skm:rx00842
 AT2G40220	positive-influence	AT1G14920	True	0	act	transcription factor regulation	ath	1	skm:rx00842
+AT2G40220	positive-influence	AT2G01570	True	0	act	transcription factor regulation	ath	1	skm:rx00842
 AT2G40220	positive-influence	AT1G66350	True	0	act	transcription factor regulation	ath	1	skm:rx00842
 ABI4|RGL2	positive-influence	AT2G36270	True	0	act	transcription factor regulation	ath	1	skm:rx00843
 ABI4|RGL2	positive-influence	AT5G17490	True	0	act	transcription factor regulation	ath	1	skm:rx00844
@@ -488723,6 +488756,7 @@ AT2G36270	positive-influence	ABI5|HY5	True	0	act	binding	ath	0	skm:rx00846
 AT5G11260	positive-influence	ABI5|HY5	True	0	act	binding	ath	0	skm:rx00846
 ABI5|HY5	positive-influence	AT2G36270	True	0	act	transcription factor regulation	ath	1	skm:rx00847
 AT1G49720	positive-influence	AT4G27410	True	0	act	transcription factor regulation	ath	1	skm:rx00848|skm:rx00849
+AT3G19290	positive-influence	AT4G27410	True	0	act	transcription factor regulation	ath	1	skm:rx00848|skm:rx00849
 AT4G34000	positive-influence	AT4G27410	True	0	act	transcription factor regulation	ath	1	skm:rx00848|skm:rx00849
 AT1G45249	positive-influence	AT4G27410	True	0	act	transcription factor regulation	ath	1	skm:rx00848|skm:rx00849
 AT1G49720	positive-influence	AT1G52890	True	0	act	transcription factor regulation	ath	1	skm:rx00850
@@ -488774,6 +488808,7 @@ AT2G46510	negative-influence	AT2G34600	True	0	inh	post-translational modificatio
 AT2G46510	negative-influence	AT1G30135	True	0	inh	post-translational modification	ath	0	skm:rx00872|skm:rx00873|skm:rx00874
 AT2G46510	negative-influence	AT3G17860	True	0	inh	post-translational modification	ath	0	skm:rx00872|skm:rx00873|skm:rx00874
 AT2G46510	negative-influence	AT1G70700	True	0	inh	post-translational modification	ath	0	skm:rx00872|skm:rx00873|skm:rx00874
+AT2G46510	negative-influence	AT5G13220	True	0	inh	post-translational modification	ath	0	skm:rx00872|skm:rx00873|skm:rx00874
 AT2G46510	negative-influence	AT1G72450	True	0	inh	post-translational modification	ath	0	skm:rx00872|skm:rx00873|skm:rx00874
 AT1G01260	negative-influence	AT1G17380	True	0	inh	post-translational modification	ath	0	skm:rx00872|skm:rx00873|skm:rx00874
 AT1G01260	negative-influence	AT1G74950	True	0	inh	post-translational modification	ath	0	skm:rx00872|skm:rx00873|skm:rx00874
@@ -488860,6 +488895,7 @@ AT5G24270	positive-influence	CBL4|CIPK24	True	0	act	binding	ath	0	skm:rx00914
 AT4G04700	positive-influence	AT1G10940	True	0	act	post-translational modification	ath	0	skm:rx00915
 AT4G04700	positive-influence	AT1G78290	True	0	act	post-translational modification	ath	0	skm:rx00915
 AT4G23650	positive-influence	AT3G50500	True	0	act	post-translational modification	ath	0	skm:rx00916
+AT1G09530	unknown-influence	AT2G18790	False	0	unk	binding	ath	0	skm:rx00917
 AT1G09530	positive-influence	PHYB-PIF3	True	0	act	binding	ath	0	skm:rx00917
 AT2G18790	positive-influence	PHYB-PIF3	True	0	act	binding	ath	0	skm:rx00917
 AT4G23650	positive-influence	AT1G10940	True	0	act	post-translational modification	ath	0	skm:rx00918|skm:rx00919

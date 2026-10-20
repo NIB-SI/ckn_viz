@@ -1,16 +1,15 @@
 id	node_type	locus_type	species	TAIR	display_label	short_name	synonyms	description	mapman	note	tissue
-12,13-EOT	Metabolite				12,13-EOT	12,13-EOT		12,13(S)-epoxylinolenic acid			not assigned
-12-OH-JA-Ile	Metabolite				12-OH-JA-Ile	12-OH-JA-Ile		12-hydroxyjasmonic acid 12-O-beta-D-glucoside			not assigned
-13-HPOT	Metabolite				13-HPOT	13-HPOT		13(S)-hydroperoxylinolenic acid			not assigned
-3H3PP-CoA	Metabolite				3H3PP-CoA	3H3PP-CoA		3-hydroxy-3-phenylpropanoyl-CoA			not assigned
-3O3PP-CoA	Metabolite				3O3PP-CoA	3O3PP-CoA		3-oxo-3-phenylpropanoyl-CoA			not assigned
-5-phosphomevalonate	Metabolite				5-phosphomevalonate	5-phosphomevalonate		mevalonic acid-5-phosphate			not assigned
-9-cis-Violaxanthin	Metabolite				9-cis-Violaxanthin	9-cis-Violaxanthin		9-cis-Violaxanthin			not assigned
-9-cis-beta-carotene	Metabolite				9-cis-beta-carotene	9-cis-beta-carotene		9-cis-beta-carotene			not assigned
-ABA	Metabolite				ABA	ABA		Abscisic acid			not assigned
-ACC	Metabolite				ACC	ACC		1-aminocyclopropane-1-carboxylate			not assigned
-AGO1|virus_CI	Complex		ath/foreign		AGO1|virus_CI	AGO1|virus_CI					not assigned
-ALA	Metabolite				ALA	ALA		alpha-linolenic-acid			not assigned
+12,13-EOT	Metabolite				12,13-EOT		10,11-EHT|epoxylinolenic acid|(9Z,13S,15Z)-12,13-epoxyoctadeca-9,11,15-trienoate	12,13(S)-epoxylinolenic acid			not assigned
+12-OH-JA-Ile	Metabolite				12-OH-JA-Ile			12-hydroxyjasmonic acid 12-O-beta-D-glucoside			not assigned
+13-HPOT	Metabolite				13-HPOT		13-HPOT|13(S)-HPOT|13(S)-HPOTE|(9Z,11E,15Z)-(13S)-13-Hydroperoxyoctadeca-9,11,15-trienoic acid|13-hydroperoxy-9,11,15-octadecatrienoic acid|11-HPHT|11(S)-hydroperoxy-hexadecatrienoic acid	13(S)-hydroperoxylinolenic acid			not assigned
+3H3PP-CoA	Metabolite				3H3PP-CoA			3-hydroxy-3-phenylpropanoyl-CoA			not assigned
+3O3PP-CoA	Metabolite				3O3PP-CoA			3-oxo-3-phenylpropanoyl-CoA			not assigned
+5-phosphomevalonate	Metabolite				5-phosphomevalonate			mevalonic acid-5-phosphate			not assigned
+9-cis-Violaxanthin	Metabolite				9-cis-Violaxanthin			9-cis-Violaxanthin			not assigned
+9-cis-beta-carotene	Metabolite				9-cis-beta-carotene			9-cis-beta-carotene			not assigned
+ABA	Metabolite				ABA		Abscisic acid|(+)-Abscisic acid|ABA|Abscisate	Abscisic acid			not assigned
+ACC	Metabolite				ACC			1-aminocyclopropane-1-carboxylate			not assigned
+ALA	Metabolite				ALA			alpha-linolenic-acid			not assigned
 AT1G01010	PlantCoding	protein_coding	ath	AT1G01010	NAC001	NAC001	NTL10|NAC domain containing protein 1|ANAC001|NAC001	NAC domain containing protein 1	14.5.7.1_RNA biosynthesis.DNA-binding transcriptional regulation.beta-hairpin exposed by alpha/beta-scaffold structure.NAC transcription factor		leaf|stem|root|flower
 AT1G01020	PlantCoding	protein_coding	ath	AT1G01020	ARV1	ARV1	ARV1	Arv1-like protein			not assigned
 AT1G01030	PlantCoding	protein_coding	ath	AT1G01030	NGA3	NGA3	NGATHA3|NGA3	NGATHA3	14.5.9.3_RNA biosynthesis.DNA-binding transcriptional regulation.beta-barrel DNA-binding domain.RAV-NGATHA transcription factor		leaf|flower
@@ -24845,87 +24844,82 @@ ATMG01300	PlantCoding	protein_coding	ath	ATMG01300	ORF136A	ORF136A				TAIR (not 
 ATMG01310	PlantCoding	protein_coding	ath	ATMG01310	ORF136B	ORF136B				TAIR (not present in Araport)	not assigned
 ATMG01360	PlantCoding	protein_coding	ath	ATMG01360	COX1	COX1	cytochrome  oxidase|COX1	cytochrome  oxidase	2.4.5.1.1_Cellular respiration.oxidative phosphorylation.cytochrome c oxidase complex.core components.component *(COX1)|50.1.9_Enzyme classification.EC_1 oxidoreductases.EC_1-9 oxidoreductase acting on heme group of donor		seed|root|leaf|stem|flower
 ATMG01410	PlantCoding	protein_coding	ath	ATMG01410	ORF204	ORF204		open reading frame 204		TAIR (not present in Araport)	seed|root|leaf|stem|flower
-ATPB|virus_HC-Pro	Complex		ath/foreign		ATPB|virus_HC-Pro	ATPB|virus_HC-Pro					not assigned
-AUX/IAA|WRKY57	Complex		ath		AUX/IAA|WRKY57	AUX/IAA|WRKY57					not assigned
-Abscisic-aldehyde	Metabolite				Abscisic-aldehyde	Abscisic-aldehyde		Abscisic aldehyde			not assigned
-Antheraxanthin	Metabolite				Antheraxanthin	Antheraxanthin		Antheraxanthin			not assigned
-BA	Metabolite				BA	BA		Benzoic acid			not assigned
-BA-CoA	Metabolite				BA-CoA	BA-CoA		benzoyl-CoA			not assigned
-BA2H	PlantCoding	protein_coding	ath		BA2H	BA2H				Abstract gene without identifier.	not assigned
-BAK1|BRI1	Complex		ath		BAK1|BRI1	BAK1|BRI1		BRASSINOSTEROID-INSENSITIVE1 and BRI1-ASSOCIATED KINASE1(SERK3)			not assigned
-BAK1|FLS2|bacteria_flg22	Complex		ath/foreign		BAK1|FLS2|bacteria_flg22	BAK1|FLS2|bacteria_flg22					not assigned
-BD	Metabolite				BD	BD		Benzaldehyde			not assigned
-BIK1|PEPR|PEP	Complex		ath		BIK1|PEPR|PEP	BIK1|PEPR|PEP					not assigned
-Brassinolide	Metabolite				Brassinolide	Brassinolide		Brassinosteroid			not assigned
-CA	Metabolite				CA	CA		Cinnamate			not assigned
-CA-CoA	Metabolite				CA-CoA	CA-CoA		Cinnamoyl-CoA			not assigned
-CDK|NPR1	Complex		ath		CDK|NPR1	CDK|NPR1					not assigned
-CDK|TGA2,5,6	Complex		ath		CDK|TGA2,5,6	CDK|TGA2,5,6					not assigned
-CDK|WRKY6,18	Complex		ath		CDK|WRKY6,18	CDK|WRKY6,18					not assigned
-CL	Metabolite				CL	CL		Carlactone			not assigned
-CLA	Metabolite				CLA	CLA		Carlactonoic acid			not assigned
-CML|Calcium	Complex		ath		CML|Calcium	CML|Calcium					not assigned
-CML|virus_HC-Pro	Complex		ath/foreign		CML|virus_HC-Pro	CML|virus_HC-Pro					not assigned
-COI1|JA-Ile|SCF	Complex		ath		COI1|JA-Ile|SCF	COI1|JA-Ile|SCF					not assigned
-CO|OBE1	Complex		ath		CO|OBE1	CO|OBE1					not assigned
-CRT|ETR	Complex		ath		CRT|ETR	CRT|ETR					not assigned
-CTR|ETR	Complex		ath		CTR|ETR	CTR|ETR					not assigned
-Calcium	Metabolite				Calcium	Calcium		Calcium			not assigned
-Chor	Metabolite				Chor	Chor		Chorismate			not assigned
-Copper	Metabolite				Copper	Copper		Copper			not assigned
-DELLA|GA|GID	Complex		ath		DELLA|GA|GID	DELLA|GA|GID					not assigned
-DMAPP	Metabolite				DMAPP	DMAPP		dimethylallyl diphosphate			not assigned
-DOPAL	Metabolite				DOPAL	DOPAL		3,4-dihydroxyphenylacetaldehyde			not assigned
-DZ	Metabolite				DZ	DZ		dihydrozeatin			not assigned
-DZ-glucosides	Metabolite				DZ-glucosides	DZ-glucosides		dihydrozeatin glucosides			not assigned
-DZ-riboside	Metabolite				DZ-riboside	DZ-riboside		dihydrozeatin riboside			not assigned
-DZ-ribotide	Metabolite				DZ-ribotide	DZ-ribotide		dihydrozeatin riboside monophosphate			not assigned
-EBF|SCF	Complex		ath		EBF|SCF	EBF|SCF					not assigned
-EDS1|MPK3,6|PAD4	Complex		ath		EDS1|MPK3,6|PAD4	EDS1|MPK3,6|PAD4					not assigned
-EDS1|PAD4	Complex		ath		EDS1|PAD4	EDS1|PAD4					not assigned
-EDS1|PAD4|SAG	Complex		ath		EDS1|PAD4|SAG	EDS1|PAD4|SAG					not assigned
-EIN3(like)|JAZ	Complex		ath		EIN3(like)|JAZ	EIN3(like)|JAZ					not assigned
-ET	Metabolite				ET	ET		Ethylene			not assigned
-ETP|SCF	Complex		ath		ETP|SCF	ETP|SCF					not assigned
-ET|ETR	Complex		ath		ET|ETR	ET|ETR					not assigned
-GA	Metabolite				GA	GA		Gibberellins			not assigned
-GA-methylester	Metabolite				GA-methylester	GA-methylester		Gibberellin A1, A3, A4 methyl ester			not assigned
-GA12	Metabolite				GA12	GA12		gibberellin A12			not assigned
-GA20	Metabolite				GA20	GA20		gibberellin A20			not assigned
-GA34	Metabolite				GA34	GA34		gibberellin A34			not assigned
-GA8	Metabolite				GA8	GA8		gibberellin A8			not assigned
-GA9	Metabolite				GA9	GA9		gibberellin A9			not assigned
-GA|GID	Complex		ath		GA|GID	GA|GID					not assigned
-GID|SCF	Complex		ath		GID|SCF	GID|SCF					not assigned
-GPAphid2	PlantCoding	protein_coding	ath		GPAphid2	GPAphid2				Abstract gene without identifier.	not assigned
-GPAphid2|RANGAP	Complex		ath		GPAphid2|RANGAP	GPAphid2|RANGAP					not assigned
-GST|SA	Complex		ath		GST|SA	GST|SA					not assigned
-Geranylgeranyl-PP	Metabolite				Geranylgeranyl-PP	Geranylgeranyl-PP		Geranylgeranyl diphosphate			not assigned
-Glu	Metabolite				Glu	Glu		UDP-alpha-D-glucose			not assigned
-HMBDP	Metabolite				HMBDP	HMBDP		(2E)-4-hydroxy-3-metylbut-2-enyl diphosphate			not assigned
-HSP90|RAR1|SGT1	Complex		ath		HSP90|RAR1|SGT1	HSP90|RAR1|SGT1					not assigned
-IAA	Metabolite				IAA	IAA		Indole-3-acetic acid			not assigned
-IAA-Ala	Metabolite				IAA-Ala	IAA-Ala		N-(indole-3-acetyl)-L-alanine			not assigned
-IAA-Asp	Metabolite				IAA-Asp	IAA-Asp		(indol-3-yl)acetyl-L-aspartate			not assigned
-IAA-Glu	Metabolite				IAA-Glu	IAA-Glu		1-O-(indol-3-ylacetyl)-beta-D-glucose			not assigned
-IAA-Leu	Metabolite				IAA-Leu	IAA-Leu		N-(indole-3-acetyl)-L-leucine			not assigned
-IAM	Metabolite				IAM	IAM		indole-3-acetamide			not assigned
-IAN	Metabolite				IAN	IAN		indole-3-acetonitrile			not assigned
-IAOx	Metabolite				IAOx	IAOx		(E)-(indol-3-yl)acetaldehyde oxime			not assigned
-IAOx-N-oxide	Metabolite				IAOx-N-oxide	IAOx-N-oxide		1-aci-nitro-2-(1H-indol-3-yl)ethane			not assigned
-IPA	Metabolite				IPA	IPA		Indole-3-pyruvate			not assigned
-Ile	Metabolite				Ile	Ile		Isoleucine			not assigned
-IsoChor	Metabolite				IsoChor	IsoChor		Isochorismate			not assigned
-IsoChor-9-Glu	Metabolite				IsoChor-9-Glu	IsoChor-9-Glu		Isochorismoyl-L-glutamate			not assigned
-JA	Metabolite				JA	JA		Jasmonic acid			not assigned
-JA-CoA	Metabolite				JA-CoA	JA-CoA		jasmonoyl-CoA			not assigned
-JA-Ile	Metabolite				JA-Ile	JA-Ile		Jasmonoyl-isoleucine			not assigned
-L-Dopa	Metabolite				L-Dopa	L-Dopa		3,4-dihydroxy-L-phenylalanine			not assigned
-L-Met	Metabolite				L-Met	L-Met		L-methionine			not assigned
-L-arogenate	Metabolite				L-arogenate	L-arogenate		L-arogenate			not assigned
-L-homo-cys	Metabolite				L-homo-cys	L-homo-cys		L-homocysteine			not assigned
-Lycopene	Metabolite				Lycopene	Lycopene		Lycopene			not assigned
-MDA	Metabolite				MDA	MDA		Malondialdehyde			not assigned
+Abscisic aldehyde	Metabolite				Abscisic aldehyde			Abscisic aldehyde			not assigned
+Antheraxanthin	Metabolite				Antheraxanthin			Antheraxanthin			not assigned
+BA	Metabolite				BA			Benzoic acid			not assigned
+BA-CoA	Metabolite				BA-CoA			benzoyl-CoA			not assigned
+BAK1|BRI1	Complex		ath		BAK1|BRI1			BRASSINOSTEROID-INSENSITIVE1 and BRI1-ASSOCIATED KINASE1(SERK3)			not assigned
+BAK1|FLS2|flg22	Complex		ath/foreign		BAK1|FLS2|flg22						not assigned
+BD	Metabolite				BD			Benzaldehyde			not assigned
+BIK1|PEPR1|PEP1	Complex		ath		BIK1|PEPR1|PEP1						not assigned
+Brassinolide	Metabolite				Brassinolide			Brassinosteroid			not assigned
+CA	Metabolite				CA		(E)-3-phenyl-2-prop -2-enoic acid|cinnamic acid|trans-cinnamate|trans-cinnamic acid|(E)-cinnamate	Cinnamate			not assigned
+CA-CoA	Metabolite				CA-CoA			Cinnamoyl-CoA			not assigned
+CDK|NPR1	Complex		ath		CDK|NPR1						not assigned
+CDK|TGA	Complex		ath		CDK|TGA						not assigned
+CDK|WRKY6,18	Complex		ath		CDK|WRKY6,18						not assigned
+CL	Metabolite				CL		CL	Carlactone			not assigned
+CLA	Metabolite				CLA		(E,2E)-2-[(4-methyl-5-oxo-2H-furan-2-yl)oxymethylidene]-4-(2,6,6-trimethylcyclohexen-1-yl)but-3-enoic acid	Carlactonoic acid			not assigned
+CML|Ca2+	Complex		ath		CML|Ca2+						not assigned
+CML|HC-Pro	Complex		ath/foreign		CML|HC-Pro						not assigned
+COI1|JA-Ile|SCF	Complex		ath		COI1|JA-Ile|SCF						not assigned
+CO|OBE1	Complex		ath		CO|OBE1						not assigned
+CTR|ETR	Complex		ath		CTR|ETR						not assigned
+Ca2+	Metabolite				Ca2+			Calcium			not assigned
+Chor	Metabolite				Chor			Chorismate			not assigned
+Cu2+	Metabolite				Cu2+			Copper			not assigned
+DELLA|GA|GID1	Complex		ath		DELLA|GA|GID1						not assigned
+DMAPP	Metabolite				DMAPP		prenyl diphosphate	dimethylallyl diphosphate			not assigned
+DOPAL	Metabolite				DOPAL			3,4-dihydroxyphenylacetaldehyde			not assigned
+DZ	Metabolite				DZ			dihydrozeatin			not assigned
+DZ-glucosides	MetaboliteFamily				DZ-glucosides		DZ7G|DZ9G|DZOG|DZROG|9-(alpha-D-glucosyl)dihydrozeatin|dihydrozeatin-7-N-glucose|dihydrozeatin riboside-O-glucoside|7-(alpha-D-glucosyl)dihydrozeatin|dihydrozeatin-O-glucoside|dihydrozeatin-9-N-glucoside-O-glucoside	dihydrozeatin glucosides			not assigned
+DZ-riboside	Metabolite				DZ-riboside		DZR	dihydrozeatin riboside			not assigned
+DZ-ribotide	Metabolite				DZ-ribotide		DZRMP	dihydrozeatin riboside monophosphate			not assigned
+EBF|SCF	Complex		ath		EBF|SCF						not assigned
+EDS1|MPK3|PAD4	Complex		ath		EDS1|MPK3|PAD4						not assigned
+EDS1|PAD4	Complex		ath		EDS1|PAD4						not assigned
+EDS1|PAD4|SAG	Complex		ath		EDS1|PAD4|SAG						not assigned
+EIN3(like)|JAZ	Complex		ath		EIN3(like)|JAZ						not assigned
+ET	Metabolite				ET			Ethylene			not assigned
+ETP|SCF	Complex		ath		ETP|SCF						not assigned
+ET|ETR	Complex		ath		ET|ETR						not assigned
+GA	MetaboliteFamily				GA			Gibberellins			not assigned
+GA-methylester	Metabolite				GA-methylester			Gibberellin A1, A3, A4 methyl ester			not assigned
+GA12	Metabolite				GA12			gibberellin A12			not assigned
+GA20	Metabolite				GA20			gibberellin A20			not assigned
+GA34	Metabolite				GA34			gibberellin A34			not assigned
+GA8	Metabolite				GA8			gibberellin A8			not assigned
+GA9	Metabolite				GA9			gibberellin A9			not assigned
+GA|GID1	Complex		ath		GA|GID1						not assigned
+GID|SCF	Complex		ath		GID|SCF						not assigned
+GPAphid2[fc00002]	PlantAbstract		ath		GPAphid2	GPAphid2	GPAphid2	GREEN PEACH APHID2		Abstract gene without identifier.	not assigned
+GPAphid2|RANGAP	Complex		ath		GPAphid2|RANGAP						not assigned
+Geranylgeranyl-PP	Metabolite				Geranylgeranyl-PP		Geranylgeranyl pyrophosphate|all-trans-Geranylgeranyl diphosphate|all-trans-Geranylgeranyl pyrophosphate|(2E,6E,10E)-3,7,11,15-Tetramethylhexadeca-2,6,10,14-tetraen-1-yl diphosphate	Geranylgeranyl diphosphate			not assigned
+Glu	Metabolite				Glu			Glutamate			not assigned
+HMBDP	Metabolite				HMBDP			(2E)-4-hydroxy-3-metylbut-2-enyl diphosphate			not assigned
+HSP90|RAR1|SGT1	Complex		ath		HSP90|RAR1|SGT1						not assigned
+IAA	Metabolite				IAA			Indole-3-acetic acid			not assigned
+IAA-Ala	Metabolite				IAA-Ala			N-(indole-3-acetyl)-L-alanine			not assigned
+IAA-Asp	Metabolite				IAA-Asp			(indol-3-yl)acetyl-L-aspartate			not assigned
+IAA-Glu	Metabolite				IAA-Glu			1-O-(indol-3-ylacetyl)-beta-D-glucose			not assigned
+IAA-Leu	Metabolite				IAA-Leu			N-(indole-3-acetyl)-L-leucine			not assigned
+IAM	Metabolite				IAM			indole-3-acetamide			not assigned
+IAN	Metabolite				IAN			indole-3-acetonitrile			not assigned
+IAOx	Metabolite				IAOx			(E)-(indol-3-yl)acetaldehyde oxime			not assigned
+IAOx N-oxide	Metabolite				IAOx N-oxide			1-aci-nitro-2-(1H-indol-3-yl)ethane			not assigned
+IPA	Metabolite				IPA			Indole-3-pyruvate			not assigned
+Ile	Metabolite				Ile			Isoleucine			not assigned
+IsoChor	Metabolite				IsoChor			Isochorismate			not assigned
+IsoChor-9-Glu	Metabolite				IsoChor-9-Glu			Isochorismoyl-L-glutamate			not assigned
+JA	Metabolite				JA			Jasmonic acid			not assigned
+JA-CoA	Metabolite				JA-CoA			jasmonoyl-CoA			not assigned
+JA-Ile	Metabolite				JA-Ile			Jasmonoyl-isoleucine			not assigned
+L-Dopa	Metabolite				L-Dopa			3,4-dihydroxy-L-phenylalanine			not assigned
+L-Met	Metabolite				L-Met			L-methionine			not assigned
+L-arogenate	Metabolite				L-arogenate			L-arogenate			not assigned
+L-homo-cys	Metabolite				L-homo-cys			L-homocysteine			not assigned
+Lycopene	Metabolite				Lycopene		all-trans-Lycopene	Lycopene			not assigned
+MDA	Metabolite				MDA		Malonaldehyde	Malondialdehyde			not assigned
 MIRF10000	PlantNonCoding	mirna	ath		MIRF10000	MIRF10000	MIRF10000			Predicted miRNA	not assigned
 MIRF10001	PlantNonCoding	mirna	ath		MIRF10001	MIRF10001	MIRF10001			Predicted miRNA	not assigned
 MIRF10002	PlantNonCoding	mirna	ath		MIRF10002	MIRF10002	MIRF10002			Predicted miRNA	not assigned
@@ -26123,113 +26117,211 @@ MIRF11200	PlantNonCoding	mirna	ath		MIRF11200	MIRF11200	MIRF11200			Predicted mi
 MIRF11201	PlantNonCoding	mirna	ath		MIRF11201	MIRF11201	MIRF11201			Predicted miRNA	not assigned
 MIRF11202	PlantNonCoding	mirna	ath		MIRF11202	MIRF11202	MIRF11202			Predicted miRNA	not assigned
 MIRF11203	PlantNonCoding	mirna	ath		MIRF11203	MIRF11203	MIRF11203			Predicted miRNA	not assigned
-MKS1|WRKY33	Complex		ath		MKS1|WRKY33	MKS1|WRKY33					not assigned
-MVA	Metabolite				MVA	MVA		Mevalonic acid			not assigned
-MeIAA	Metabolite				MeIAA	MeIAA		methyl (indol-3-yl)acetate			not assigned
-MeJA	Metabolite				MeJA	MeJA		methyl jasmonic acid			not assigned
-MeSA	Metabolite				MeSA	MeSA		methyl salicylate			not assigned
-N-pyruvoyl-L-Glu	Metabolite				N-pyruvoyl-L-Glu	N-pyruvoyl-L-Glu		N-pyruvoyl-L-glutamate			not assigned
-NAC019|TCP8	Complex		ath		NAC019|TCP8	NAC019|TCP8					not assigned
-NDR1|RIN4	Complex		ath		NDR1|RIN4	NDR1|RIN4					not assigned
-NPR1|NPR1	Complex		ath		NPR1|NPR1	NPR1|NPR1					not assigned
-NPR1|TGA2,5,6	Complex		ath		NPR1|TGA2,5,6	NPR1|TGA2,5,6					not assigned
-NPR1|WRKY6,18	Complex		ath		NPR1|WRKY6,18	NPR1|WRKY6,18					not assigned
-O2	Metabolite				O2	O2		Oxygen			not assigned
-OBE1|WRKY11	Complex		ath		OBE1|WRKY11	OBE1|WRKY11					not assigned
-OBE1|WRKY17	Complex		ath		OBE1|WRKY17	OBE1|WRKY17					not assigned
-OG	Metabolite				OG	OG		Oligogalacturonides			not assigned
-OPC4-CoA	Metabolite				OPC4-CoA	OPC4-CoA		OPC4-CoA			not assigned
-OPC6-CoA	Metabolite				OPC6-CoA	OPC6-CoA		OPC6-CoA			not assigned
-OPC8	Metabolite				OPC8	OPC8		oxopentenyl-cyclopentane-octanoic acid			not assigned
-OPC8-CoA	Metabolite				OPC8-CoA	OPC8-CoA		oxopentenyl-cyclopentane-octanoyl-CoA			not assigned
-OPDA	Metabolite				OPDA	OPDA		12-oxophytodienoic acid			not assigned
-PA	Metabolite				PA	PA		Phosphatidic Acid			not assigned
-PAA	Metabolite				PAA	PAA		Phenylacetaldehyde			not assigned
-PEPR|PEP	Complex		ath		PEPR|PEP	PEPR|PEP					not assigned
-Phe	Metabolite				Phe	Phe		Phenylalanine			not assigned
-Phytoene	Metabolite				Phytoene	Phytoene		15-cis-Phytoene			not assigned
-Prep	Metabolite				Prep	Prep		prephenate			not assigned
-R-gene	PlantCoding	protein_coding	ath		R-gene	R-gene				Abstract gene without identifier.	not assigned
-R-gene|virus_PVY	Complex		ath/foreign		R-gene|virus_PVY	R-gene|virus_PVY					not assigned
-RANGAP|Rx	Complex		ath		RANGAP|Rx	RANGAP|Rx					not assigned
-RISC|MIR390	Complex		ath		RISC|MIR390	RISC|MIR390					not assigned
-RISC|virus_vsiRNA	Complex		ath/foreign		RISC|virus_vsiRNA	RISC|virus_vsiRNA		RNA-induced silencing complex			not assigned
-ROS	Metabolite				ROS	ROS		Reactive oxygen species			not assigned
-Rx	PlantCoding	protein_coding	ath		Rx	Rx				Abstract gene without identifier.	not assigned
-S-alkyl-thiohydroximate	Metabolite				S-alkyl-thiohydroximate	S-alkyl-thiohydroximate		S-(Indolylmethylthiohydroximoyl)-L-cysteine			not assigned
-SA	Metabolite				SA	SA		Salicylic acid			not assigned
-SA-Asp	Metabolite				SA-Asp	SA-Asp		Salicyloyl-aspartate			not assigned
-SAG	Metabolite				SAG	SAG		salicylic acid 2-O-beta-D-glucoside			not assigned
-SAH	Metabolite				SAH	SAH		S-adenosyl-l-homocysteine			not assigned
-SAMe	Metabolite				SAMe	SAMe		S-adenosyl-L-methionine			not assigned
-SARD1|TCP8	Complex		ath		SARD1|TCP8	SARD1|TCP8					not assigned
-SCF	Complex		ath		SCF	SCF		SCF			not assigned
-SCL14|TGA2,5,6	Complex		ath		SCL14|TGA2,5,6	SCL14|TGA2,5,6					not assigned
-SL	Metabolite				SL	SL		Biologically active strigolactones (strigol and orobanchol)			not assigned
-TCP8|WRKY28	Complex		ath		TCP8|WRKY28	TCP8|WRKY28					not assigned
-TORC1	Complex		ath		TORC1	TORC1					not assigned
-Thiohydroximate	Metabolite				Thiohydroximate	Thiohydroximate		Indolylmethylthiohydroximate			not assigned
-Thr	Metabolite				Thr	Thr		Threonine			not assigned
-Trp	Metabolite				Trp	Trp		Tryptophan			not assigned
-Tyr	Metabolite				Tyr	Tyr		L-tyrosine			not assigned
-Violaxanthin	Metabolite				Violaxanthin	Violaxanthin		Violaxanthin			not assigned
-WD/bHLH/MYB	Complex		ath		WD/bHLH/MYB	WD/bHLH/MYB		WD/bHLH/MYB			not assigned
-WRKY30|WRKY53	Complex		ath		WRKY30|WRKY53	WRKY30|WRKY53					not assigned
-Xanthoxin	Metabolite				Xanthoxin	Xanthoxin		Xanthoxin			not assigned
-Zeaxanthin	Metabolite				Zeaxanthin	Zeaxanthin		Zeaxanthin			not assigned
-abiotic_drought	ForeignAbiotic		foreign		Drought	Drought		Stress - Drought			not assigned
-abiotic_heat	ForeignAbiotic		foreign		Heat	Heat		Stress - Heat			not assigned
-abiotic_waterlogging	ForeignAbiotic		foreign		Waterlogging	Waterlogging		Stress - Waterlogging			not assigned
-all-trans-Neurosporene	Metabolite				all-trans-Neurosporene	all-trans-Neurosporene		all-trans-Neurosporene			not assigned
-all-trans-Phytofluene	Metabolite				all-trans-Phytofluene	all-trans-Phytofluene		all-trans-Phytofluene			not assigned
-all-trans-zeta-Carotene	Metabolite				all-trans-zeta-Carotene	all-trans-zeta-Carotene		all-trans-zeta-Carotene			not assigned
-apo-beta-carotenal	Metabolite				apo-beta-carotenal	apo-beta-carotenal		9-cis-10'-apo-beta-carotenal			not assigned
-ath_anthocyanins	Process		ath		Anthocyanin-accumulation	Anthocyanin-accumulation		Accumulation of anthocynanins.			not assigned
-ath_co2-deficit	Process		ath		CO2-deficiency	CO2-deficiency		ROS processes.			not assigned
-ath_growth	Process		ath		Growth	Growth					not assigned
-ath_o2-deficit	Process		ath		O2-deficiency	O2-deficiency					not assigned
-ath_phenolics	Process		ath		Phenolics production	Phenolics production		Phenolic compounds  (such as coumaric acid) production, leading towards alkaloids, and the destruction of pathogens/insects. 			not assigned
-ath_stomata	Process		ath		Stomatal closure	Stomatal closure		Phenotype response to water deficit			not assigned
-ath_thermotolerance	Process		ath		Thermotolerance	Thermotolerance					not assigned
-ath_trichomes	Process		ath		Trichome-initiation	Trichome-initiation		Initiation of trichome growth.			not assigned
-bacteria	ForeignEntity		foreign		trichous-bacteria	trichous-bacteria					not assigned
-bacteria_flg22	ForeignCoding		foreign		flg22	flg22		flagellin fragment			not assigned
-beta-Carotene	Metabolite				beta-Carotene	beta-Carotene		all-trans-beta-carotene			not assigned
-beta-Cryptoxanthin	Metabolite				beta-Cryptoxanthin	beta-Cryptoxanthin		beta-Cryptoxanthin			not assigned
-cZ	Metabolite				cZ	cZ		cis-zeatin			not assigned
-cZ-glucosides	Metabolite				cZ-glucosides	cZ-glucosides		cis-zeatin glucosides			not assigned
-cZ-riboside	Metabolite				cZ-riboside	cZ-riboside		cis-zeatin riboside			not assigned
-cZ-ribotide	Metabolite				cZ-ribotide	cZ-ribotide		cis-zeatin riboside monophosphate			not assigned
-eATP	Metabolite				eATP	eATP		extracellular ATP			not assigned
-electron	Metabolite				electron	electron		electron			not assigned
-ent-Copalyl-PP	Metabolite				ent-Copalyl-PP	ent-Copalyl-PP		ent-Copalyl diphosphate			not assigned
-ent-Kaurene	Metabolite				ent-Kaurene	ent-Kaurene		ent-Kaurene			not assigned
-ent-Kaurenoic-acid	Metabolite				ent-Kaurenoic-acid	ent-Kaurenoic-acid		ent-Kaurenoic acid			not assigned
-gamma-Carotene	Metabolite				gamma-Carotene	gamma-Carotene		gamma-Carotene			not assigned
-iP	Metabolite				iP	iP		N6-isopentenyladenine			not assigned
-iP-glucosides	Metabolite				iP-glucosides	iP-glucosides		isopentenyl adenine glucosides			not assigned
-iP-riboside	Metabolite				iP-riboside	iP-riboside		N6-isopentenyladenosine			not assigned
-iP-ribotide	Metabolite				iP-ribotide	iP-ribotide		isopentenyl adenine ribotides			not assigned
-iaaM	PlantCoding	protein_coding	ath		iaaM	iaaM		unknown enzyme		Abstract gene without identifier.	not assigned
-p-Coumaric-acid	Metabolite				p-Coumaric-acid	p-Coumaric-acid		Hydroxycinnamic acid isonomer			not assigned
-phospholipids	Metabolite				phospholipids	phospholipids		Common membrane phospholipids, such as phosphatidylcholine (PC) and phosphatidylethanolamine (PE)			not assigned
-prenyl-tRNA	Metabolite				prenyl-tRNA	prenyl-tRNA		tRNA containing 6-isopentenyladenosine			not assigned
-ribosome	Complex		ath		ribosome	ribosome		ribosome			not assigned
-tRNA-adenine	Metabolite				tRNA-adenine	tRNA-adenine		Adenosine in tRNA			not assigned
-tZ	Metabolite				tZ	tZ		trans-zeatin; [6-((E)-4-hydroxy-3-methylbut-2-enylamino)purine]			not assigned
-tZ-glucoside	Metabolite				tZ-glucoside	tZ-glucoside		trans-zeatin glucosides			not assigned
-tZ-riboside	Metabolite				tZ-riboside	tZ-riboside		9-ribosyl-trans-zeatin; [6-((E)-4-hydroxy-3-methylbut-2-enylamino)-9-beta-D-ribofuranosylpurine]			not assigned
-tZ-ribotide	Metabolite				tZ-ribotide	tZ-ribotide		9-ribosyl-trans-zeatin-5'-triphosphate			not assigned
-virus_6K2	ForeignCoding		foreign		6K2	6K2		small peptide of unknown functions			not assigned
-virus_CI	ForeignCoding		foreign		CI	CI		RNA helicase with ATPase activity			not assigned
-virus_CP	ForeignCoding		foreign		CP	CP		capsid/coat protein			not assigned
-virus_HC-Pro	ForeignCoding		foreign		HC-Pro	HC-Pro		Helper Component PROteinase			not assigned
-virus_NIa-Pro	ForeignCoding		foreign		NIa-Pro	NIa-Pro		protease			not assigned
-virus_NIb	ForeignCoding		foreign		NIb	NIb		RNA-dependent RNA polymerase			not assigned
-virus_P1	ForeignCoding		foreign		P1	P1		serine protease			not assigned
-virus_P3	ForeignCoding		foreign		P3	P3		cell-to-cell movement			not assigned
-virus_PVY	ForeignEntity		foreign		potyvirus	potyvirus					not assigned
-virus_VPg	ForeignCoding		foreign		VPg	VPg		viral protein genome-linked			not assigned
-virus_dsRNA	ForeignNonCoding		foreign		viral dsRNA	viral dsRNA		viral double stranded RNA (siRNAs precursor)			not assigned
-virus_me-vsiRNA	ForeignNonCoding		foreign		me-vsiRNA	me-vsiRNA		methylated viral-derived small interfering RNAs			not assigned
-virus_vsiRNA	ForeignNonCoding		foreign		vsiRNA	vsiRNA		viral-derived small interfering RNAs			not assigned
+MKS1|WRKY33	Complex		ath		MKS1|WRKY33						not assigned
+MVA	Metabolite				MVA		(R)-Mevalonate|Mevalonic acid|3,5-Dihydroxy-3-methylvaleric acid|(3R)-3,5-Dihydroxy-3-methylpentanoic acid|(R)-Mevalonic acid	Mevalonic acid			not assigned
+MeIAA	Metabolite				MeIAA			methyl (indol-3-yl)acetate			not assigned
+MeJA	Metabolite				MeJA			methyl jasmonic acid			not assigned
+MeSA	Metabolite				MeSA			methyl salicylate			not assigned
+N-pyruvoyl-L-Glu	Metabolite				N-pyruvoyl-L-Glu		2-hydroxy-acryloyl-N-glutamate	N-pyruvoyl-L-glutamate			not assigned
+NAC019|TCP8	Complex		ath		NAC019|TCP8						not assigned
+NDR1|RIN4	Complex		ath		NDR1|RIN4						not assigned
+NPR1|NPR1	Complex		ath		NPR1|NPR1						not assigned
+NPR1|TGA	Complex		ath		NPR1|TGA						not assigned
+NPR1|WRKY18	Complex		ath		NPR1|WRKY18						not assigned
+O2	Metabolite				O2			Oxygen			not assigned
+OBE1|WRKY11	Complex		ath		OBE1|WRKY11						not assigned
+OBE1|WRKY17	Complex		ath		OBE1|WRKY17						not assigned
+OG	Metabolite				OG			Oligogalacturonides			not assigned
+OPC4-CoA	Metabolite				OPC4-CoA			OPC4-CoA			not assigned
+OPC6-CoA	Metabolite				OPC6-CoA			OPC6-CoA			not assigned
+OPC8	Metabolite				OPC8			oxopentenyl-cyclopentane-octanoic acid			not assigned
+OPC8-CoA	Metabolite				OPC8-CoA			oxopentenyl-cyclopentane-octanoyl-CoA			not assigned
+OPDA	Metabolite				OPDA		(15Z)-12-oxophyto-10,15-dienoate|12-OPDA	12-oxophytodienoic acid			not assigned
+PA	Metabolite				PA			Phosphatidic Acid			not assigned
+PAA	Metabolite				PAA		2-phenylacetaldehyde|PAA|hyacinthin|phenylethanal|PHA	Phenylacetaldehyde			not assigned
+PEPR1|PEP1	Complex		ath		PEPR1|PEP1						not assigned
+Phe	Metabolite				Phe		L-phenylalanine|endophenyl|L-phe	Phenylalanine			not assigned
+Phytoene	Metabolite				Phytoene		15-cis-Phytoene	15-cis-Phytoene			not assigned
+Prep	Metabolite				Prep			prephenate			not assigned
+TNL[fc00004]	PlantAbstract		ath		TNL	TNL	TNL	Toll/Interleukin-1 receptor (TIR)-NLRs		Abstract gene without identifier.	not assigned
+R-gene|potyvirus	Complex		ath/foreign		R-gene|potyvirus						not assigned
+RANGAP|Rx	Complex		ath		RANGAP|Rx						not assigned
+RISC - miR390	Complex		ath		RISC - miR390						not assigned
+RISC - vsiRNA	Complex		ath/foreign		RISC - vsiRNA			RNA-induced silencing complex			not assigned
+ROS	MetaboliteFamily				ROS			Reactive oxygen species			not assigned
+Rx[fc00196]	PlantAbstract		ath		Rx	Rx	Rx			Abstract gene without identifier.	not assigned
+S-alkyl-thiohydroximate	Metabolite				S-alkyl-thiohydroximate		(Z)-1-(L-cystein-S-yl)-N-hydroxy-2-(1H-indol-3-yl)ethan-1-imine|(E)-1-(L-Cystein-S-Yl)-N-Hydroxy-2-(1H-Indol-3-Yl)Ethan-1-Imine	S-(Indolylmethylthiohydroximoyl)-L-cysteine			not assigned
+SA	Metabolite				SA		salicylate	Salicylic acid			not assigned
+SA-Asp	Metabolite				SA-Asp			Salicyloyl-aspartate			not assigned
+SAG	Metabolite				SAG			salicylic acid 2-O-beta-D-glucoside			not assigned
+SAH	Metabolite				SAH			S-adenosyl-l-homocysteine			not assigned
+SAMe	Metabolite				SAMe			S-adenosyl-L-methionine			not assigned
+SARD1|TCP8	Complex		ath		SARD1|TCP8						not assigned
+SCF	Complex		ath		SCF			SCF			not assigned
+SCL14|TGA	Complex		ath		SCL14|TGA						not assigned
+SL	MetaboliteFamily				SL		(+)-5-deoxystrigol|strigalactone|5DS|orobanchol|strigol	Biologically active strigolactones (strigol and orobanchol)			not assigned
+TCP8|WRKY28	Complex		ath		TCP8|WRKY28						not assigned
+TORC1	Complex		ath		TORC1						not assigned
+Thiohydroximate	Metabolite				Thiohydroximate		(Z)-2-(1H-indol-3-yl)-1-thioacetohydroximate	Indolylmethylthiohydroximate			not assigned
+Thr	Metabolite				Thr			Threonine			not assigned
+Trp	Metabolite				Trp			Tryptophan			not assigned
+Tyr	Metabolite				Tyr			L-tyrosine			not assigned
+Violaxanthin	Metabolite				Violaxanthin		all-trans-Violaxanthin	Violaxanthin			not assigned
+WD/bHLH/MYB	Complex		ath		WD/bHLH/MYB			WD/bHLH/MYB			not assigned
+WRKY30|WRKY53	Complex		ath		WRKY30|WRKY53						not assigned
+Xanthoxin	Metabolite				Xanthoxin		2-cis,4-trans-Xanthoxin	Xanthoxin			not assigned
+Zeaxanthin	Metabolite				Zeaxanthin		(3R,3'R)-beta,beta-Carotene-3,3'-diol	Zeaxanthin			not assigned
+Drought	ForeignAbiotic		foreign		Drought						not assigned
+Heat	ForeignAbiotic		foreign		Heat						not assigned
+Waterlogging	ForeignAbiotic		foreign		Waterlogging						not assigned
+all-trans-Neurosporene	Metabolite				all-trans-Neurosporene			all-trans-Neurosporene			not assigned
+all-trans-Phytofluene	Metabolite				all-trans-Phytofluene			all-trans-Phytofluene			not assigned
+all-trans-zeta-Carotene	Metabolite				all-trans-zeta-Carotene			all-trans-zeta-Carotene			not assigned
+9-cis-10'-apo-beta-carotenal	Metabolite				9-cis-10'-apo-beta-carotenal			9-cis-10'-apo-beta-carotenal			not assigned
+Anthocyanin-accumulation	Process		ath		Anthocyanin-accumulation			Accumulation of anthocynanins.			not assigned
+CO2-deficiency	Process		ath		CO2-deficiency			ROS processes.			not assigned
+Growth	Process		ath		Growth			Normal plant growth related to development, primary metabolism, and biomass.			not assigned
+O2-deficiency	Process		ath		O2-deficiency		hypoxia	Insufficient availability of oxygen.			not assigned
+Phenolics production	Process		ath		Phenolics production			Phenolic compounds (such as coumaric acid) production, leading towards alkaloids, and the destruction of pathogens/insects.			not assigned
+Stomatal closure	Process		ath		Stomatal closure			Phenotype response to water deficit			not assigned
+Thermotolerance	Process		ath		Thermotolerance			Ability to adapt to high temperature stress.			not assigned
+Trichome-initiation	Process		ath		Trichome-initiation			Initiation of trichome growth.			not assigned
+trichous-bacteria	ForeignEntity		foreign		trichous-bacteria						not assigned
+flg22	ForeignCoding		foreign		flg22			flagellin fragment			not assigned
+beta-Carotene	Metabolite				beta-Carotene		all-trans-beta-Carotene|beta-carotene|all-trans-beta-carotene|1,3,3-trimethyl-2-[(1Z,3E,5E,7E,9E,11Z,13E,15Z,17E)-3,7,12,16-tetramethyl-18-(2,6,6-trimethylcyclohexen-1-yl)octadeca-1,3,5,7,9,11,13,15,17-nonaenyl]cyclohexene	all-trans-beta-carotene			not assigned
+beta-Cryptoxanthin	Metabolite				beta-Cryptoxanthin			beta-Cryptoxanthin			not assigned
+cZ	Metabolite				cZ			cis-zeatin			not assigned
+cZ-glucosides	MetaboliteFamily				cZ-glucosides		cZ7G|cZ9G|cZOG|cZROG|cis-Zeatin-N-glucoside|cis-Zeatin-O-glucoside|7-(beta-D-glucosyl)-cis-zeatin|9-(beta-D-glucosyl)-cis-zeatin|O-glucosyl-cis-zeatin riboside|cis-Zeatin-O-glucoside riboside|cis-Zeatin-9-glucoside	cis-zeatin glucosides			not assigned
+cZ-riboside	Metabolite				cZ-riboside		cZR	cis-zeatin riboside			not assigned
+cZ-ribotide	Metabolite				cZ-ribotide		cZRMP	cis-zeatin riboside monophosphate			not assigned
+eATP	Metabolite				eATP			extracellular ATP			not assigned
+e-	Metabolite				e-			electron			not assigned
+ent-Copalyl-PP	Metabolite				ent-Copalyl-PP			ent-Copalyl diphosphate			not assigned
+ent-Kaurene	Metabolite				ent-Kaurene			ent-Kaurene			not assigned
+ent-Kaurenoic acid	Metabolite				ent-Kaurenoic acid			ent-Kaurenoic acid			not assigned
+gamma-Carotene	Metabolite				gamma-Carotene		gamma-Carotene	gamma-Carotene			not assigned
+iP	Metabolite				iP			N6-isopentenyladenine			not assigned
+iP-glucosides	MetaboliteFamily				iP-glucosides		iP7G|iP9G|iPOG|iPROG|9-(alpha-D-glucosyl)-N6-isopentenyladenine|9-(alpha-D-glucosyl)-N6-isopentenyladenosine|7-(alpha-D-glucosyl)-N6-isopentenyladenine|7-(alpha-D-glucosyl)-N6-isopentenyladenosine|N6-isopentenyladenine-O-glucoside|N6-isopentenyladenosine-O-glucoside|isopentenyladenine-O-glucoside riboside|isopentenyladenine-9-glucoside|isopentenyladenine-7-glucoside	isopentenyl adenine glucosides			not assigned
+iP-riboside	Metabolite				iP-riboside		iPR	N6-isopentenyladenosine			not assigned
+iP-ribotide	MetaboliteFamily				iP-ribotide		iPRTP|iPRDP|iPRMP	isopentenyl adenine ribotides			not assigned
+iaaM[fc00253]	PlantAbstract		ath		iaaM	iaaM	iaaM	unknown enzyme		Abstract gene without identifier.	not assigned
+p-Coumaric acid	Metabolite				p-Coumaric acid		4-Hydroxycinnamic acid|p-coumarate|trans-3-(4'-hydroxyphenyl)-2-propenoic acid|(2E)-3-(4-Hydroxyphenyl)prop-2-enoic acid	Hydroxycinnamic acid isonomer			not assigned
+phospholipids	Metabolite				phospholipids			Common membrane phospholipids, such as phosphatidylcholine (PC) and phosphatidylethanolamine (PE)			not assigned
+prenyl-tRNA	Metabolite				prenyl-tRNA			tRNA containing 6-isopentenyladenosine			not assigned
+tRNA-adenine	Metabolite				tRNA-adenine			Adenosine in tRNA			not assigned
+tZ	Metabolite				tZ			trans-zeatin; [6-((E)-4-hydroxy-3-methylbut-2-enylamino)purine]			not assigned
+tZ-glucoside	MetaboliteFamily				tZ-glucoside		tZ7G|tZ9G|tZOG|tZROG|trans-Zeatin-N-glucoside|trans-Zeatin-O-glucoside|trans-zeatin-7-beta-D-glucoside|O-glucosyl-trans-zeatin riboside|trans-Zeatin-O-glucoside riboside|trans-Zeatin-9-glucoside	trans-zeatin glucosides			not assigned
+tZ-riboside	Metabolite				tZ-riboside		tZR	9-ribosyl-trans-zeatin; [6-((E)-4-hydroxy-3-methylbut-2-enylamino)-9-beta-D-ribofuranosylpurine]			not assigned
+tZ-ribotide	MetaboliteFamily				tZ-ribotide		tZRTP|tZRDP|tZRMP	9-ribosyl-trans-zeatin-5'-triphosphate			not assigned
+6K2	ForeignCoding		foreign		6K2			small peptide of unknown functions			not assigned
+CI	ForeignCoding		foreign		CI			RNA helicase with ATPase activity			not assigned
+CP	ForeignCoding		foreign		CP			capsid/coat protein			not assigned
+HC-Pro	ForeignCoding		foreign		HC-Pro		HCPro	Helper Component PROteinase			not assigned
+NIa-Pro	ForeignCoding		foreign		NIa-Pro			protease			not assigned
+NIb	ForeignCoding		foreign		NIb			RNA-dependent RNA polymerase			not assigned
+P1	ForeignCoding		foreign		P1			serine protease			not assigned
+P3	ForeignCoding		foreign		P3			cell-to-cell movement			not assigned
+potyvirus	ForeignEntity		foreign		potyvirus			Potyvirus is a genus of ssRNA(+) virus in the family Potyviridae.			not assigned
+VPg	ForeignCoding		foreign		VPg			viral protein genome-linked			not assigned
+viral dsRNA	ForeignNonCoding		foreign		viral dsRNA			viral double stranded RNA (siRNAs precursor)			not assigned
+me-vsiRNA	ForeignNonCoding		foreign		me-vsiRNA			methylated viral-derived small interfering RNAs			not assigned
+vsiRNA	ForeignNonCoding		foreign		vsiRNA			viral-derived small interfering RNAs			not assigned
+12-OH-JA	Metabolite				12-OH-JA		tuberonic acid|12-Hydroxyjasmonic acid	12-hydroxyjasmonate			not assigned
+8' OH-ABA	Metabolite				8' OH-ABA		8'-Hydroxyabscisate	8'-Hydroxyl ABA			not assigned
+ABA-GE	Metabolite				ABA-GE		ABA glucose ester	Abscisic acid glucose ester			not assigned
+ABF1|IDD14	Complex		ath		ABF1|IDD14						not assigned
+ABF2|IDD14	Complex		ath		ABF2|IDD14						not assigned
+ABF3|IDD14	Complex		ath		ABF3|IDD14						not assigned
+ABF4|IDD14	Complex		ath		ABF4|IDD14						not assigned
+ABI4|RGL2	Complex		ath		ABI4|RGL2						not assigned
+ABI5|HY5	Complex		ath		ABI5|HY5						not assigned
+ADH[fc00534]	PlantAbstract		ath		ADH	ADH	ADH	Alcohol dehydrogenase			not assigned
+AKT1|AIP1	Complex		ath		AKT1|AIP1						not assigned
+BB	Metabolite				BB			Benzyl benzoate			not assigned
+BS	Metabolite				BS			Benzyl Salicylate			not assigned
+Benzyl alcohol	Metabolite				Benzyl alcohol			Benzyl alcohol			not assigned
+CBL10|Ca2+	Complex		ath		CBL10|Ca2+						not assigned
+CBL1|CIPK1	Complex		ath		CBL1|CIPK1						not assigned
+CBL1|CIPK23	Complex		ath		CBL1|CIPK23						not assigned
+CBL2|CIPK23	Complex		ath		CBL2|CIPK23						not assigned
+CBL2|CIPK26	Complex		ath		CBL2|CIPK26						not assigned
+CBL2|CIPK26|Ca2+	Complex		ath		CBL2|CIPK26|Ca2+						not assigned
+CBL2|CIPK3	Complex		ath		CBL2|CIPK3						not assigned
+CBL2|CIPK3|Ca2+	Complex		ath		CBL2|CIPK3|Ca2+						not assigned
+CBL2|CIPK9	Complex		ath		CBL2|CIPK9						not assigned
+CBL2|CIPK9|Ca2+	Complex		ath		CBL2|CIPK9|Ca2+						not assigned
+CBL2|Ca2+	Complex		ath		CBL2|Ca2+						not assigned
+CBL3|CIPK23	Complex		ath		CBL3|CIPK23						not assigned
+CBL3|CIPK26	Complex		ath		CBL3|CIPK26						not assigned
+CBL3|CIPK26|Ca2+	Complex		ath		CBL3|CIPK26|Ca2+						not assigned
+CBL3|CIPK3	Complex		ath		CBL3|CIPK3						not assigned
+CBL3|CIPK3|Ca2+	Complex		ath		CBL3|CIPK3|Ca2+						not assigned
+CBL3|CIPK9	Complex		ath		CBL3|CIPK9						not assigned
+CBL3|CIPK9|Ca2+	Complex		ath		CBL3|CIPK9|Ca2+						not assigned
+CBL3|Ca2+	Complex		ath		CBL3|Ca2+						not assigned
+CBL4|CIPK24	Complex		ath		CBL4|CIPK24						not assigned
+CBL4|Ca2+	Complex		ath		CBL4|Ca2+						not assigned
+CBL9|CIPK1	Complex		ath		CBL9|CIPK1						not assigned
+CBL9|CIPK23	Complex		ath		CBL9|CIPK23						not assigned
+CDK|RAP2-6	Complex		ath		CDK|RAP2-6						not assigned
+CIPK16|AKT1	Complex		ath		CIPK16|AKT1						not assigned
+CIPK16|CBL1	Complex		ath		CIPK16|CBL1						not assigned
+CIPK16|CBL2	Complex		ath		CIPK16|CBL2						not assigned
+CIPK16|CBL3	Complex		ath		CIPK16|CBL3						not assigned
+CIPK16|CBL9	Complex		ath		CIPK16|CBL9						not assigned
+CIPK23|AIP1	Complex		ath		CIPK23|AIP1						not assigned
+CIPK23|AKT1	Complex		ath		CIPK23|AKT1						not assigned
+CIPK24|CBL10	Complex		ath		CIPK24|CBL10						not assigned
+CIPK6|AKT1	Complex		ath		CIPK6|AKT1						not assigned
+CIPK6|CBL1	Complex		ath		CIPK6|CBL1						not assigned
+CIPK6|CBL2	Complex		ath		CIPK6|CBL2						not assigned
+CIPK6|CBL3	Complex		ath		CIPK6|CBL3						not assigned
+CIPK6|CBL9	Complex		ath		CIPK6|CBL9						not assigned
+CIPK8|CBL1	Complex		ath		CIPK8|CBL1						not assigned
+CIPK8|CBL10	Complex		ath		CIPK8|CBL10						not assigned
+CIPK8|CBL5	Complex		ath		CIPK8|CBL5						not assigned
+CMI1|ICR1	Complex		ath		CMI1|ICR1						not assigned
+CML12|PID	Complex		ath		CML12|PID						not assigned
+CPK12|GRF8	Complex		ath		CPK12|GRF8						not assigned
+D14|MAX2|SCF	Complex		ath		D14|MAX2|SCF						not assigned
+DPA	Metabolite				DPA		(-)-Dihydrophaseic acid	Dihydrophaseic acid			not assigned
+EDS1-WRKY18	Complex		ath		EDS1-WRKY18						not assigned
+EIN3|NPR1	Complex		ath		EIN3|NPR1						not assigned
+FKBP42|CAM	Complex		ath		FKBP42|CAM						not assigned
+FKBP42|HSP90	Complex		ath		FKBP42|HSP90						not assigned
+FKBP62|HSP90.1	Complex		ath		FKBP62|HSP90.1						not assigned
+GAI|GI	Complex		ath		GAI|GI						not assigned
+GI|PIF4	Complex		ath		GI|PIF4						not assigned
+HSFA1d|PIF4	Complex		ath		HSFA1d|PIF4						not assigned
+HSP70|HSP90|SGT1	Complex		ath		HSP70|HSP90|SGT1						not assigned
+InsP4	Metabolite				InsP4						not assigned
+InsP5	Metabolite				InsP5			soluble inositol pentakisphosphate			not assigned
+InsP6	Metabolite				InsP6			soluble inositol pentakisphosphate 6			not assigned
+InsP7	Metabolite				InsP7			soluble inositol pentakisphosphate			not assigned
+InsP8	Metabolite				InsP8			soluble inositol pentakisphosphate			not assigned
+MeCLA	Metabolite				MeCLA		(11R)-methyl carlactonoate|SL-LIKE1	Methyl carlactonoate			not assigned
+NPR1-EDS1	Complex		ath		NPR1-EDS1						not assigned
+NPR1|CUL3	Complex		ath		NPR1|CUL3						not assigned
+NPR1|CUL3A	Complex		ath		NPR1|CUL3A						not assigned
+NRG1.1-EDS1	Complex		ath		NRG1.1-EDS1						not assigned
+P5C	Metabolite				P5C			1-Pyrroline-5-carboxylate			not assigned
+PAR[fc00445]	PlantAbstract		ath		PAR	PAR	PAR	Phaseic acid reductase			not assigned
+PBP1|PID	Complex		ath		PBP1|PID						not assigned
+PHYB-PIF3	Complex		ath		PHYB-PIF3						not assigned
+PR1|cholesterol	Complex		ath		PR1|cholesterol						not assigned
+Phaseic acid	Metabolite				Phaseic acid		PA	Phaseic acid			not assigned
+Photosynthesis	Process		ath		Photosynthesis		light reactions|carbon fixation|Calvin-Benson-Bassham cycle|dark reactions	Photosynthesis is a process in which energy from sunlight is harvested and used to fix CO2 into carbohydrates. During photosynthesis the solar energy is trapped by light-harvesting complexes, and used to split a donor molecule, generating high potential electrons that are channeled to NADP+, forming NADPH, which can be used to reduce CO2.			not assigned
+Phytophthora	ForeignEntity		foreign		Phytophthora						not assigned
+Proline accumulation	Process		ath		Proline accumulation			Phenotype response to water deficit			not assigned
+RAP2-6|SNRK2	Complex		ath		RAP2-6|SNRK2						not assigned
+TNL-effector	ForeignCoding		foreign		TNL-effector						not assigned
+UDP-Glc	Metabolite				UDP-Glc			UDP-alpha-D-glucose			not assigned
+WRKY50|TGA2	Complex		ath		WRKY50|TGA2						not assigned
+WRKY70|Ub	Complex		ath		WRKY70|Ub						not assigned
+cholesterol	Metabolite				cholesterol						not assigned
+cis-prenyl-tRNA	Metabolite				cis-prenyl-tRNA			tRNA containing N6-(cis-hydroxy)isopentenyladenosine			not assigned
+oxIAA	Metabolite				oxIAA		oxindole-3-acetic acid	2-oxindole-3-acetic acid			not assigned
+p-Coumaroyl-CoA	Metabolite				p-Coumaroyl-CoA		4-Coumaroyl-CoA|(E)-4-Coumaroyl-CoA|trans-4-coumaroyl-CoA(4-)	p-Coumaroyl-CoA			not assigned
+red light	ForeignAbiotic		foreign		red light			red light			not assigned
+vsiRNA12986	ForeignNonCoding		foreign		vsiRNA12986			virus-derived small interfering RNA targeting GA20ox			not assigned
+vsiRNA34327	ForeignNonCoding		foreign		vsiRNA34327			virus-derived small interfering RNA targeting GA1			not assigned

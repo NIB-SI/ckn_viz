@@ -70,7 +70,7 @@ class CKN(object):
     def load_CKN(self,  edge_path, node_path):
 
         # columns: source, interaction, target, directed, rank, effect, type, species, isTFregulation,
-        # interactionSources (CKN v2.0.1: extended SIF, source and target are columns 0 and 2)
+        # interactionSources (CKN v2.1: extended SIF, source and target are columns 0 and 2)
         ckn = gt.load_graph_from_csv(
             edge_path,
             directed=False,
@@ -300,7 +300,7 @@ def edge_style(attrs):
 
     return e
 
-# by node_type, the PSS class (CKN v2.0.1; the colours of the CKN v2 types)
+# by node_type, the PSS class (CKN v2.1; the colours of the CKN v2 types)
 GENE_STYLE = {'shape': 'box', 'color': {'background': '#98FB98', 'border': '#057c05'}}
 BIOTIC_STYLE = {
     'shape': 'diamond',
@@ -319,6 +319,7 @@ NODE_STYLE = {
     },
     'PlantNonCoding': GENE_STYLE,
     'PlantPseudogene': GENE_STYLE,
+    'PlantAbstract': GENE_STYLE,          # PSS clusters without gene ids (v2.1, e.g. TNL[fc00004])
     'ForeignCoding': BIOTIC_STYLE,
     'ForeignEntity': BIOTIC_STYLE,
     'ForeignNonCoding': BIOTIC_STYLE,
@@ -329,6 +330,10 @@ NODE_STYLE = {
     },
     # every one else,
     'Metabolite': {
+        'shape': 'circle',
+        'color': {'background': '#fff0f5', 'border': '#ff6799'}
+    },
+    'MetaboliteFamily': {                 # (v2.1, e.g. ROS)
         'shape': 'circle',
         'color': {'background': '#fff0f5', 'border': '#ff6799'}
     },

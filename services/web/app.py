@@ -3,10 +3,9 @@ import json
 import itertools
 import networkx as nx
 
-from flask import Flask, flash, g, redirect, render_template, request, session
+from flask import Flask, flash, g, redirect, render_template, request
 from flask import Blueprint
 
-import redis
 
 from flask_cors import CORS, cross_origin
 
@@ -15,8 +14,6 @@ try:
 except ImportError:
     import utils
 
-from flask_session import Session
-sess = Session()
 
 BASEDIR = os.path.dirname(__file__)
 # CKN v2.1 (CKN v2 with PSS of 2026-10, in the format of the PSS downloads, MapMan from GoMapMan 2), from
@@ -108,11 +105,6 @@ def expand():
 @cross_origin()
 def main():
 
-    if '_user_id' in session:
-        headers = {'Userid': session['_user_id']}
-    else:
-        headers = {}
-
     return render_template('index.html')
 
 def create_app(test_config=None):
@@ -122,20 +114,6 @@ def create_app(test_config=None):
     app.config['UMAMI_SCRIPT_URL'] = os.environ.get('UMAMI_SCRIPT_URL', 'https://skm.nib.si/analytics/script.js')
     app.config['UMAMI_WEBSITE_ID'] = os.environ.get('UMAMI_WEBSITE_ID', '')
     CORS(app)
-
-    rport = 6379
-    rs = redis.Redis(host='redis', port=rport, password=os.environ.get('REDIS_PASSWORD') or None)
-    try:
-        rs.ping()
-    except redis.exceptions.ConnectionError:
-        print(f'Warning: Redis is not running on port {rport}. Not using this setting.')
-    else:
-        app.config.from_mapping(
-            # Flask Session settings
-            SESSION_TYPE='redis',
-            SESSION_REDIS=redis.Redis(host='redis', port=rport, password=os.environ.get('REDIS_PASSWORD') or None)
-        )
-    sess.init_app(app)
 
     app.register_blueprint(bp)
     return app

@@ -62,4 +62,5 @@ RUN chown -R app:app $APP_HOME
 USER app
 
 # run entrypoint.prod.sh
-ENTRYPOINT ["/home/app/web/entrypoint.prod.sh"]
+# micromamba's _entrypoint.sh activates the environment (gunicorn, graph-tool) first
+ENTRYPOINT ["/usr/local/bin/_entrypoint.sh", "/home/app/web/entrypoint.prod.sh"]

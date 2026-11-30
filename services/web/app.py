@@ -1,13 +1,11 @@
 import os
 import json
 import itertools
-import networkx as nx
 
 from flask import Flask, flash, g, redirect, render_template, request
 from flask import Blueprint
 
 
-from flask_cors import CORS, cross_origin
 
 try:
     from . import utils
@@ -102,7 +100,6 @@ def expand():
     return json.dumps(json_data)
 
 @bp.route('/')
-@cross_origin()
 def main():
 
     return render_template('index.html')
@@ -113,8 +110,6 @@ def create_app(test_config=None):
     # web analytics: the Umami instance of skm.nib.si (no tag without a website id)
     app.config['UMAMI_SCRIPT_URL'] = os.environ.get('UMAMI_SCRIPT_URL', 'https://skm.nib.si/analytics/script.js')
     app.config['UMAMI_WEBSITE_ID'] = os.environ.get('UMAMI_WEBSITE_ID', '')
-    CORS(app)
-
     app.register_blueprint(bp)
     return app
 

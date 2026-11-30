@@ -9,7 +9,6 @@ import re
 import copy
 from html.entities import name2codepoint as n2cp
 
-import networkx as nx
 
 
 import graph_tool as gt
@@ -19,7 +18,6 @@ from graph_tool.centrality import pagerank
 
 # from fuzzywuzzy import fuzz, process
 
-import requests
 
 RE_HTML_ENTITY = re.compile(r'&(#?)([xX]?)(\w{1,8});', re.UNICODE)
 

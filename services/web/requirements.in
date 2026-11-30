@@ -1,0 +1,5 @@
+# The CKN Explorer's direct dependencies (graph-tool comes from conda-forge, see the Dockerfiles).
+# requirements.txt is generated from this file:
+#   uv pip compile requirements.in -o requirements.txt --python-version 3.12 --python-platform x86_64-manylinux_2_28
+Flask
+gunicorn
